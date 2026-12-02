@@ -1,16 +1,16 @@
 <?php
 /**
- * Komara Forged functions and definitions.
+ * Creativee functions and definitions.
  *
  * Strictly thin bootstrap loading modular theme-territory includes.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
 
-if ( ! defined( 'KOMARA_FORGED_VERSION' ) ) {
-	define( 'KOMARA_FORGED_VERSION', wp_get_theme( get_template() )->get( 'Version' ) );
+if ( ! defined( 'CREATIVEE_VERSION' ) ) {
+	define( 'CREATIVEE_VERSION', wp_get_theme( get_template() )->get( 'Version' ) );
 }
 
 require_once get_template_directory() . '/inc/settings.php';

@@ -2,13 +2,13 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Komara Forged 1.0.0\n"
+"Project-Id-Version: Creativee 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/arramuse-lab/Creativee/issues\n"
-"POT-Creation-Date: 2026-12-02 12:37+0000\n"
+"POT-Creation-Date: 2026-12-02 12:55+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Domain: komara-forged\n"
+"X-Domain: creativee\n"
 
 #: 404.php:15
 msgid "ERROR 404 / BAY NOT FOUND"
@@ -189,11 +189,11 @@ msgid "Next Dispatch"
 msgstr ""
 
 #: inc/admin-notice.php:72
-msgid "Welcome to Komara Forged."
+msgid "Welcome to Creativee."
 msgstr ""
 
 #: inc/admin-notice.php:73
-msgid "Customize your Forged Obsidian studio presets, surface lighting, and navigation menus to match your Daihatsu Ayla X showcase."
+msgid "Customize your Creativee Obsidian studio presets, surface lighting, and navigation menus to match your Daihatsu Ayla X showcase."
 msgstr ""
 
 #: inc/admin-notice.php:76
@@ -209,15 +209,15 @@ msgid "Dismiss"
 msgstr ""
 
 #: inc/block-styles-patterns.php:21
-msgid "Obsidian Studio Glass"
+msgid "Creativee Obsidian Glass"
 msgstr ""
 
 #: inc/block-styles-patterns.php:29
-msgid "Forged Studio Callout"
+msgid "Creativee Studio Callout"
 msgstr ""
 
-#: inc/block-styles-patterns.php:38
-msgid "Komara Forged Studio"
+#: inc/block-styles-patterns.php:38 template-parts/studio-showcase.php:346
+msgid "Creativee Studio"
 msgstr ""
 
 #: inc/block-styles-patterns.php:44
@@ -233,7 +233,7 @@ msgid "Explore Studio Specs"
 msgstr ""
 
 #: inc/block-styles-patterns.php:51
-msgid "Forged Studio Feature Banner"
+msgid "Creativee Studio Feature Banner"
 msgstr ""
 
 #: inc/block-styles-patterns.php:52
@@ -278,11 +278,11 @@ msgid "Search: %s"
 msgstr ""
 
 #: inc/settings.php:18
-msgid "Forged Obsidian (Default)"
+msgid "Creativee Obsidian (Default)"
 msgstr ""
 
 #: inc/settings.php:19
-msgid "Dark architectural workshop canvas matching Forged Studio & Ice Blue Metallic Daihatsu Ayla X."
+msgid "Dark architectural workshop canvas matching Creativee Studio & Ice Blue Metallic Daihatsu Ayla X."
 msgstr ""
 
 #: inc/settings.php:35
@@ -314,11 +314,11 @@ msgid "DAIHATSU AYLA X"
 msgstr ""
 
 #: inc/settings.php:113
-msgid "Ice Blue Metallic — Forged Architectural Studio Experience"
+msgid "Ice Blue Metallic — Creativee Architectural Studio Experience"
 msgstr ""
 
 #: inc/settings.php:245 inc/settings.php:246
-msgid "Komara Forged Settings"
+msgid "Creativee Settings"
 msgstr ""
 
 #: inc/settings.php:289
@@ -326,7 +326,7 @@ msgid "Preset tokens loaded. Save Changes to publish."
 msgstr ""
 
 #: inc/settings.php:312
-msgid "Komara Forged Studio Settings"
+msgid "Creativee Studio Settings"
 msgstr ""
 
 #: inc/settings.php:313
@@ -630,7 +630,7 @@ msgid "LIGHTING ENVIRONMENT"
 msgstr ""
 
 #: template-parts/studio-showcase.php:188
-msgid "Forged Loft"
+msgid "Creativee Loft"
 msgstr ""
 
 #: template-parts/studio-showcase.php:189
@@ -746,7 +746,7 @@ msgid "Forged architectural loft studio render of Ice Blue Metallic Daihatsu Ayl
 msgstr ""
 
 #: template-parts/studio-showcase.php:304
-msgid "FORGED LOFT STUDIO"
+msgid "CREATIVEE LOFT STUDIO"
 msgstr ""
 
 #: template-parts/studio-showcase.php:305
@@ -754,7 +754,7 @@ msgid "ORIGINAL AYLA X PHOTO"
 msgstr ""
 
 #: template-parts/studio-showcase.php:313
-msgid "Slide to compare Forged Studio render with Original Daihatsu Ayla X photo"
+msgid "Slide to compare Creativee Studio render with Original Daihatsu Ayla X photo"
 msgstr ""
 
 #: template-parts/studio-showcase.php:325
@@ -795,10 +795,6 @@ msgstr ""
 
 #: template-parts/studio-showcase.php:345
 msgid "DIRECTION"
-msgstr ""
-
-#: template-parts/studio-showcase.php:346
-msgid "Komara Creative Studio"
 msgstr ""
 
 #: template-parts/studio-showcase.php:361
@@ -894,7 +890,7 @@ msgid "Your Name"
 msgstr ""
 
 #: template-parts/studio-showcase.php:445
-msgid "Komara Client"
+msgid "Creativee Client"
 msgstr ""
 
 #: template-parts/studio-showcase.php:448

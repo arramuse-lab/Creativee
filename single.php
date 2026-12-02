@@ -2,43 +2,43 @@
 /**
  * Single post template with LCP hero media, multi-page pagination, author card, and comments.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
 
 get_header();
 ?>
-<main id="kf-main" class="kf-main kf-main-editorial" role="main" tabindex="-1">
-	<div class="kf-container">
+<main id="creativee-main" class="creativee-main creativee-main-editorial" role="main" tabindex="-1">
+	<div class="creativee-container">
 		<?php get_template_part( 'template-parts/breadcrumbs' ); ?>
 
-		<div class="kf-layout-grid">
-			<div class="kf-primary-col">
+		<div class="creativee-layout-grid">
+			<div class="creativee-primary-col">
 				<?php
 				while ( have_posts() ) :
 					the_post();
 					?>
-					<article id="post-<?php the_ID(); ?>" <?php post_class( 'kf-single-article kf-surface' ); ?>>
-						<header class="kf-entry-header">
-							<div class="kf-entry-meta">
+					<article id="post-<?php the_ID(); ?>" <?php post_class( 'creativee-single-article creativee-surface' ); ?>>
+						<header class="creativee-entry-header">
+							<div class="creativee-entry-meta">
 								<?php
-								$komara_forged_cats = get_the_category();
-								if ( ! empty( $komara_forged_cats ) ) :
+								$creativee_cats = get_the_category();
+								if ( ! empty( $creativee_cats ) ) :
 									?>
-									<a class="kf-card-cat" href="<?php echo esc_url( get_category_link( $komara_forged_cats[0]->term_id ) ); ?>">
-										<?php echo esc_html( $komara_forged_cats[0]->name ); ?>
+									<a class="creativee-card-cat" href="<?php echo esc_url( get_category_link( $creativee_cats[0]->term_id ) ); ?>">
+										<?php echo esc_html( $creativee_cats[0]->name ); ?>
 									</a>
 								<?php endif; ?>
-								<time class="kf-card-date" datetime="<?php echo esc_attr( get_the_date( DATE_W3C ) ); ?>">
+								<time class="creativee-card-date" datetime="<?php echo esc_attr( get_the_date( DATE_W3C ) ); ?>">
 									<?php echo esc_html( get_the_date( '' ) ); ?>
 								</time>
-								<span class="kf-meta-author">
+								<span class="creativee-meta-author">
 									<?php
 									echo esc_html(
 										sprintf(
 											/* translators: %s: author display name. */
-											__( 'By %s', 'komara-forged' ),
+											__( 'By %s', 'creativee' ),
 											get_the_author()
 										)
 									);
@@ -46,16 +46,16 @@ get_header();
 								</span>
 							</div>
 
-							<h1 class="kf-entry-title"><?php echo esc_html( komara_forged_get_post_title() ); ?></h1>
+							<h1 class="creativee-entry-title"><?php echo esc_html( creativee_get_post_title() ); ?></h1>
 						</header>
 
 						<?php if ( has_post_thumbnail() ) : ?>
-							<div class="kf-entry-hero">
+							<div class="creativee-entry-hero">
 								<?php
 								the_post_thumbnail(
 									'large',
 									array(
-										'class'         => 'kf-entry-hero-img',
+										'class'         => 'creativee-entry-hero-img',
 										'loading'       => 'eager',
 										'decoding'      => 'sync',
 										'fetchpriority' => 'high',
@@ -65,15 +65,15 @@ get_header();
 							</div>
 						<?php endif; ?>
 
-						<div class="entry-content kf-entry-content">
+						<div class="entry-content creativee-entry-content">
 							<?php
 							the_content();
 
 							wp_link_pages(
 								array(
-									'before'      => '<nav class="kf-page-links" aria-label="' . esc_attr__( 'Post pages', 'komara-forged' ) . '"><span class="kf-page-links-label">' . esc_html__( 'Pages:', 'komara-forged' ) . '</span>',
+									'before'      => '<nav class="creativee-page-links" aria-label="' . esc_attr__( 'Post pages', 'creativee' ) . '"><span class="creativee-page-links-label">' . esc_html__( 'Pages:', 'creativee' ) . '</span>',
 									'after'       => '</nav>',
-									'link_before' => '<span class="kf-page-num">',
+									'link_before' => '<span class="creativee-page-num">',
 									'link_after'  => '</span>',
 								)
 							);
@@ -81,11 +81,11 @@ get_header();
 						</div>
 
 						<?php
-						$komara_forged_tags = get_the_tag_list( '<div class="kf-entry-tags">', '', '</div>' );
-						if ( $komara_forged_tags ) :
+						$creativee_tags = get_the_tag_list( '<div class="creativee-entry-tags">', '', '</div>' );
+						if ( $creativee_tags ) :
 							?>
-							<footer class="kf-entry-footer">
-								<?php echo wp_kses_post( $komara_forged_tags ); ?>
+							<footer class="creativee-entry-footer">
+								<?php echo wp_kses_post( $creativee_tags ); ?>
 							</footer>
 						<?php endif; ?>
 					</article>
@@ -93,8 +93,8 @@ get_header();
 					<?php
 					the_post_navigation(
 						array(
-							'prev_text' => '<span class="kf-nav-subtitle">' . esc_html__( 'Previous Dispatch', 'komara-forged' ) . '</span><span class="kf-nav-title">%title</span>',
-							'next_text' => '<span class="kf-nav-subtitle">' . esc_html__( 'Next Dispatch', 'komara-forged' ) . '</span><span class="kf-nav-title">%title</span>',
+							'prev_text' => '<span class="creativee-nav-subtitle">' . esc_html__( 'Previous Dispatch', 'creativee' ) . '</span><span class="creativee-nav-title">%title</span>',
+							'next_text' => '<span class="creativee-nav-subtitle">' . esc_html__( 'Next Dispatch', 'creativee' ) . '</span><span class="creativee-nav-title">%title</span>',
 						)
 					);
 

@@ -2,7 +2,7 @@
 /**
  * Presentational breadcrumb trail builder.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -12,14 +12,14 @@ defined( 'ABSPATH' ) || exit;
  *
  * @return array<int, array{label: string, url: string}>
  */
-function komara_forged_get_breadcrumb_items() {
+function creativee_get_breadcrumb_items() {
 	if ( is_front_page() || is_404() ) {
 		return array();
 	}
 
 	$items = array(
 		array(
-			'label' => __( 'Studio', 'komara-forged' ),
+			'label' => __( 'Studio', 'creativee' ),
 			'url'   => home_url( '/' ),
 		),
 	);
@@ -27,7 +27,7 @@ function komara_forged_get_breadcrumb_items() {
 	if ( is_home() ) {
 		$blog_id = (int) get_option( 'page_for_posts' );
 		$items[] = array(
-			'label' => $blog_id ? komara_forged_get_post_title( $blog_id ) : __( 'Journal', 'komara-forged' ),
+			'label' => $blog_id ? creativee_get_post_title( $blog_id ) : __( 'Journal', 'creativee' ),
 			'url'   => '',
 		);
 		return $items;
@@ -53,7 +53,7 @@ function komara_forged_get_breadcrumb_items() {
 			);
 		}
 		$items[] = array(
-			'label' => komara_forged_get_post_title(),
+			'label' => creativee_get_post_title(),
 			'url'   => '',
 		);
 		return $items;
@@ -63,12 +63,12 @@ function komara_forged_get_breadcrumb_items() {
 		$ancestors = array_reverse( get_post_ancestors( get_the_ID() ) );
 		foreach ( $ancestors as $anc_id ) {
 			$items[] = array(
-				'label' => komara_forged_get_post_title( $anc_id ),
+				'label' => creativee_get_post_title( $anc_id ),
 				'url'   => get_permalink( $anc_id ),
 			);
 		}
 		$items[] = array(
-			'label' => komara_forged_get_post_title(),
+			'label' => creativee_get_post_title(),
 			'url'   => '',
 		);
 		return $items;
@@ -83,7 +83,7 @@ function komara_forged_get_breadcrumb_items() {
 			);
 		}
 		$items[] = array(
-			'label' => komara_forged_get_post_title(),
+			'label' => creativee_get_post_title(),
 			'url'   => '',
 		);
 		return $items;
@@ -115,7 +115,7 @@ function komara_forged_get_breadcrumb_items() {
 	if ( is_search() ) {
 		$items[] = array(
 			/* translators: %s: search query. */
-			'label' => sprintf( __( 'Search: %s', 'komara-forged' ), get_search_query() ),
+			'label' => sprintf( __( 'Search: %s', 'creativee' ), get_search_query() ),
 			'url'   => '',
 		);
 		return $items;

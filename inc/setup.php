@@ -2,7 +2,7 @@
 /**
  * Theme setup, supports, menus, widgets, asset enqueues, and presentational helpers.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -12,18 +12,18 @@ defined( 'ABSPATH' ) || exit;
  *
  * @return void
  */
-function komara_forged_content_width() {
-	$GLOBALS['content_width'] = apply_filters( 'komara_forged_content_width', 840 );
+function creativee_content_width() {
+	$GLOBALS['content_width'] = apply_filters( 'creativee_content_width', 840 );
 }
-add_action( 'after_setup_theme', 'komara_forged_content_width', 0 );
+add_action( 'after_setup_theme', 'creativee_content_width', 0 );
 
 /**
  * Register core WordPress theme supports, image sizes, and nav menus.
  *
  * @return void
  */
-function komara_forged_setup() {
-	load_theme_textdomain( 'komara-forged', get_template_directory() . '/languages' );
+function creativee_setup() {
+	load_theme_textdomain( 'creativee', get_template_directory() . '/languages' );
 
 	add_theme_support( 'automatic-feed-links' );
 	add_theme_support( 'title-tag' );
@@ -77,60 +77,60 @@ function komara_forged_setup() {
 	add_editor_style( 'assets/css/editor-style.css' );
 
 	set_post_thumbnail_size( 800, 600, true );
-	add_image_size( 'komara-forged-card', 640, 480, true );
-	add_image_size( 'komara-forged-story', 540, 640, true );
-	add_image_size( 'komara-forged-thumb', 160, 160, true );
+	add_image_size( 'creativee-card', 640, 480, true );
+	add_image_size( 'creativee-story', 540, 640, true );
+	add_image_size( 'creativee-thumb', 160, 160, true );
 
 	register_nav_menus(
 		array(
-			'primary' => __( 'Primary Navigation', 'komara-forged' ),
-			'social'  => __( 'Social Links Menu', 'komara-forged' ),
-			'footer'  => __( 'Footer Navigation', 'komara-forged' ),
+			'primary' => __( 'Primary Navigation', 'creativee' ),
+			'social'  => __( 'Social Links Menu', 'creativee' ),
+			'footer'  => __( 'Footer Navigation', 'creativee' ),
 		)
 	);
 }
-add_action( 'after_setup_theme', 'komara_forged_setup' );
+add_action( 'after_setup_theme', 'creativee_setup' );
 
 /**
  * Register sidebar widget area.
  *
  * @return void
  */
-function komara_forged_widgets_init() {
+function creativee_widgets_init() {
 	register_sidebar(
 		array(
-			'name'          => __( 'Studio Sidebar', 'komara-forged' ),
-			'id'            => 'komara-forged-sidebar',
-			'description'   => __( 'Widgets rendered on blog, archive, search, and single article views.', 'komara-forged' ),
-			'before_widget' => '<section id="%1$s" class="kf-widget kf-surface %2$s">',
+			'name'          => __( 'Studio Sidebar', 'creativee' ),
+			'id'            => 'creativee-sidebar',
+			'description'   => __( 'Widgets rendered on blog, archive, search, and single article views.', 'creativee' ),
+			'before_widget' => '<section id="%1$s" class="creativee-widget creativee-surface %2$s">',
 			'after_widget'  => '</section>',
-			'before_title'  => '<h2 class="kf-widget-title">',
+			'before_title'  => '<h2 class="creativee-widget-title">',
 			'after_title'   => '</h2>',
 		)
 	);
 }
-add_action( 'widgets_init', 'komara_forged_widgets_init' );
+add_action( 'widgets_init', 'creativee_widgets_init' );
 
 /**
  * Enqueue front-end styles and deferred vanilla JS.
  *
  * @return void
  */
-function komara_forged_enqueue_assets() {
+function creativee_enqueue_assets() {
 	wp_enqueue_style(
-		'komara-forged-theme',
+		'creativee-theme',
 		get_template_directory_uri() . '/assets/css/theme.css',
 		array(),
-		KOMARA_FORGED_VERSION
+		CREATIVEE_VERSION
 	);
 
-	wp_add_inline_style( 'komara-forged-theme', komara_forged_build_dynamic_css() );
+	wp_add_inline_style( 'creativee-theme', creativee_build_dynamic_css() );
 
 	wp_enqueue_script(
-		'komara-forged-main',
+		'creativee-main',
 		get_template_directory_uri() . '/assets/js/main.js',
 		array(),
-		KOMARA_FORGED_VERSION,
+		CREATIVEE_VERSION,
 		array(
 			'in_footer' => true,
 			'strategy'  => 'defer',
@@ -141,7 +141,7 @@ function komara_forged_enqueue_assets() {
 		wp_enqueue_script( 'comment-reply' );
 	}
 }
-add_action( 'wp_enqueue_scripts', 'komara_forged_enqueue_assets' );
+add_action( 'wp_enqueue_scripts', 'creativee_enqueue_assets' );
 
 /**
  * Append layout, surface mode, and color scheme classes to <body>.
@@ -149,26 +149,26 @@ add_action( 'wp_enqueue_scripts', 'komara_forged_enqueue_assets' );
  * @param array<int, string> $classes Existing body classes.
  * @return array<int, string>
  */
-function komara_forged_body_classes( $classes ) {
-	$opts = komara_forged_get_options();
+function creativee_body_classes( $classes ) {
+	$opts = creativee_get_options();
 
-	$classes[] = 'kf-preset-' . sanitize_html_class( $opts['preset'] );
-	$classes[] = 'kf-sidebar-' . sanitize_html_class( $opts['sidebar'] );
-	$classes[] = komara_forged_is_dark_canvas( $opts ) ? 'kf-scheme-dark' : 'kf-scheme-light';
+	$classes[] = 'creativee-preset-' . sanitize_html_class( $opts['preset'] );
+	$classes[] = 'creativee-sidebar-' . sanitize_html_class( $opts['sidebar'] );
+	$classes[] = creativee_is_dark_canvas( $opts ) ? 'creativee-scheme-dark' : 'creativee-scheme-light';
 
 	if ( ! empty( $opts['borderless'] ) ) {
-		$classes[] = 'kf-borderless';
+		$classes[] = 'creativee-borderless';
 	}
 	if ( ! empty( $opts['ambient_glow'] ) ) {
-		$classes[] = 'kf-ambient-glow';
+		$classes[] = 'creativee-ambient-glow';
 	}
 	if ( is_front_page() ) {
-		$classes[] = 'kf-studio-home';
+		$classes[] = 'creativee-studio-home';
 	}
 
 	return $classes;
 }
-add_filter( 'body_class', 'komara_forged_body_classes' );
+add_filter( 'body_class', 'creativee_body_classes' );
 
 /**
  * Return post title with accessible fallback for untitled posts.
@@ -176,12 +176,12 @@ add_filter( 'body_class', 'komara_forged_body_classes' );
  * @param int|WP_Post|null $post Optional post ID or object.
  * @return string
  */
-function komara_forged_get_post_title( $post = null ) {
+function creativee_get_post_title( $post = null ) {
 	$title = get_the_title( $post );
 	$plain = trim( wp_strip_all_tags( (string) $title ) );
 
 	if ( '' === $plain ) {
-		return __( '(Untitled)', 'komara-forged' );
+		return __( '(Untitled)', 'creativee' );
 	}
 
 	return $title;
@@ -192,7 +192,7 @@ function komara_forged_get_post_title( $post = null ) {
  *
  * @return array<string, array<string, bool>>
  */
-function komara_forged_allowed_svg_tags() {
+function creativee_allowed_svg_tags() {
 	return array(
 		'svg'      => array(
 			'xmlns'       => true,
@@ -261,9 +261,9 @@ function komara_forged_allowed_svg_tags() {
  * @param string $name Icon identifier.
  * @return string
  */
-function komara_forged_icon_svg( $name ) {
+function creativee_icon_svg( $name ) {
 	$icons = array(
-		'mark'      => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="28" height="22" fill="currentColor" aria-hidden="true" focusable="false"><polygon points="0,28 8,0 16,0 8,28"/><polygon points="15,12 27,0 36,0 23,13 35,28 26,28"/></svg>',
+		'mark'      => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="28" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M10 0h24l-3 6H13L8 14l5 8h18l3 6H10L1 14 10 0z"/></svg>',
 		'search'    => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" stroke-width="1.8"/><line x1="20" y1="20" x2="16.2" y2="16.2" stroke-width="1.8"/></svg>',
 		'menu'      => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" aria-hidden="true" focusable="false"><line x1="3" y1="7" x2="21" y2="7" stroke-width="1.8"/><line x1="3" y1="12" x2="21" y2="12" stroke-width="1.8"/><line x1="3" y1="17" x2="21" y2="17" stroke-width="1.8"/></svg>',
 		'close'     => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18" stroke-width="1.8"/><line x1="18" y1="6" x2="6" y2="18" stroke-width="1.8"/></svg>',
@@ -289,7 +289,7 @@ function komara_forged_icon_svg( $name ) {
  * @param string $variant Visual variant: orb|outline|pill.
  * @return void
  */
-function komara_forged_render_social_menu( $variant = 'orb' ) {
+function creativee_render_social_menu( $variant = 'orb' ) {
 	$locations = get_nav_menu_locations();
 	if ( empty( $locations['social'] ) ) {
 		return;
@@ -300,7 +300,7 @@ function komara_forged_render_social_menu( $variant = 'orb' ) {
 		return;
 	}
 
-	$allowed  = komara_forged_allowed_svg_tags();
+	$allowed  = creativee_allowed_svg_tags();
 	$host_map = array(
 		'facebook.com'  => 'facebook',
 		'fb.com'        => 'facebook',
@@ -313,14 +313,14 @@ function komara_forged_render_social_menu( $variant = 'orb' ) {
 		'linkedin.com'  => 'linkedin',
 	);
 
-	echo '<ul class="kf-social-list kf-social-' . esc_attr( sanitize_html_class( $variant ) ) . '" aria-label="' . esc_attr__( 'Social Links', 'komara-forged' ) . '">';
+	echo '<ul class="creativee-social-list creativee-social-' . esc_attr( sanitize_html_class( $variant ) ) . '" aria-label="' . esc_attr__( 'Social Links', 'creativee' ) . '">';
 	foreach ( $items as $item ) {
 		$host = (string) wp_parse_url( $item->url, PHP_URL_HOST );
 		$host = strtolower( preg_replace( '/^www\./', '', $host ) );
 		$icon = isset( $host_map[ $host ] ) ? $host_map[ $host ] : 'link';
 
-		echo '<li><a class="kf-social-link" href="' . esc_url( $item->url ) . '" target="_blank" rel="noopener noreferrer" aria-label="' . esc_attr( $item->title ) . '">';
-		echo wp_kses( komara_forged_icon_svg( $icon ), $allowed );
+		echo '<li><a class="creativee-social-link" href="' . esc_url( $item->url ) . '" target="_blank" rel="noopener noreferrer" aria-label="' . esc_attr( $item->title ) . '">';
+		echo wp_kses( creativee_icon_svg( $icon ), $allowed );
 		echo '</a></li>';
 	}
 	echo '</ul>';
@@ -331,20 +331,20 @@ function komara_forged_render_social_menu( $variant = 'orb' ) {
  *
  * @return void
  */
-function komara_forged_fallback_nav() {
-	echo '<ul id="kf-primary-menu" class="kf-nav-list">';
+function creativee_fallback_nav() {
+	echo '<ul id="creativee-primary-menu" class="creativee-nav-list">';
 	if ( is_front_page() ) {
-		echo '<li class="kf-nav-item"><a class="kf-nav-link is-active" href="#kf-stage-studio">' . esc_html__( 'STUDIO', 'komara-forged' ) . '</a></li>';
-		echo '<li class="kf-nav-sep" aria-hidden="true"></li>';
-		echo '<li class="kf-nav-item"><a class="kf-nav-link" href="#kf-stage-exterior">' . esc_html__( 'EXTERIOR', 'komara-forged' ) . '</a></li>';
-		echo '<li class="kf-nav-sep" aria-hidden="true"></li>';
-		echo '<li class="kf-nav-item"><a class="kf-nav-link" href="#kf-stage-craft">' . esc_html__( 'CRAFT', 'komara-forged' ) . '</a></li>';
-		echo '<li class="kf-nav-sep" aria-hidden="true"></li>';
-		echo '<li class="kf-nav-item"><a class="kf-nav-link" href="#kf-stage-specs">' . esc_html__( 'SPECS', 'komara-forged' ) . '</a></li>';
-		echo '<li class="kf-nav-sep" aria-hidden="true"></li>';
-		echo '<li class="kf-nav-item"><a class="kf-nav-link" href="#kf-stage-contact">' . esc_html__( 'CONTACT', 'komara-forged' ) . '</a></li>';
+		echo '<li class="creativee-nav-item"><a class="creativee-nav-link is-active" href="#creativee-stage-studio">' . esc_html__( 'STUDIO', 'creativee' ) . '</a></li>';
+		echo '<li class="creativee-nav-sep" aria-hidden="true"></li>';
+		echo '<li class="creativee-nav-item"><a class="creativee-nav-link" href="#creativee-stage-exterior">' . esc_html__( 'EXTERIOR', 'creativee' ) . '</a></li>';
+		echo '<li class="creativee-nav-sep" aria-hidden="true"></li>';
+		echo '<li class="creativee-nav-item"><a class="creativee-nav-link" href="#creativee-stage-craft">' . esc_html__( 'CRAFT', 'creativee' ) . '</a></li>';
+		echo '<li class="creativee-nav-sep" aria-hidden="true"></li>';
+		echo '<li class="creativee-nav-item"><a class="creativee-nav-link" href="#creativee-stage-specs">' . esc_html__( 'SPECS', 'creativee' ) . '</a></li>';
+		echo '<li class="creativee-nav-sep" aria-hidden="true"></li>';
+		echo '<li class="creativee-nav-item"><a class="creativee-nav-link" href="#creativee-stage-contact">' . esc_html__( 'CONTACT', 'creativee' ) . '</a></li>';
 	} else {
-		echo '<li class="kf-nav-item"><a class="kf-nav-link" href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'STUDIO', 'komara-forged' ) . '</a></li>';
+		echo '<li class="creativee-nav-item"><a class="creativee-nav-link" href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'STUDIO', 'creativee' ) . '</a></li>';
 		$pages = get_pages(
 			array(
 				'number'      => 5,
@@ -352,8 +352,8 @@ function komara_forged_fallback_nav() {
 			)
 		);
 		foreach ( $pages as $page ) {
-			echo '<li class="kf-nav-sep" aria-hidden="true"></li>';
-			echo '<li class="kf-nav-item"><a class="kf-nav-link" href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( komara_forged_get_post_title( $page ) ) . '</a></li>';
+			echo '<li class="creativee-nav-sep" aria-hidden="true"></li>';
+			echo '<li class="creativee-nav-item"><a class="creativee-nav-link" href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( creativee_get_post_title( $page ) ) . '</a></li>';
 		}
 	}
 	echo '</ul>';

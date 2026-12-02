@@ -2,7 +2,7 @@
 /**
  * Presentational Core Web Vitals preloading for local WOFF2 fonts and above-the-fold LCP media.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
  *
  * @return void
  */
-function komara_forged_preload_critical_assets() {
+function creativee_preload_critical_assets() {
 	$theme_uri = get_template_directory_uri();
 
 	printf(
@@ -45,7 +45,7 @@ function komara_forged_preload_critical_assets() {
 		global $wp_query;
 		if ( ! empty( $wp_query->posts[0] ) && has_post_thumbnail( $wp_query->posts[0]->ID ) ) {
 			$thumb_id = (int) get_post_thumbnail_id( $wp_query->posts[0]->ID );
-			$size     = 'komara-forged-card';
+			$size     = 'creativee-card';
 		}
 	}
 
@@ -65,4 +65,4 @@ function komara_forged_preload_critical_assets() {
 		}
 	}
 }
-add_action( 'wp_head', 'komara_forged_preload_critical_assets', 1 );
+add_action( 'wp_head', 'creativee_preload_critical_assets', 1 );

@@ -2,7 +2,7 @@
 /**
  * WordPress Dashboard Theme Settings and dynamic :root CSS token engine.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -12,11 +12,11 @@ defined( 'ABSPATH' ) || exit;
  *
  * @return array<string, array<string, mixed>>
  */
-function komara_forged_get_presets() {
+function creativee_get_presets() {
 	return array(
-		'forged-obsidian' => array(
-			'label'        => __( 'Forged Obsidian (Default)', 'komara-forged' ),
-			'description'  => __( 'Dark architectural workshop canvas matching Forged Studio & Ice Blue Metallic Daihatsu Ayla X.', 'komara-forged' ),
+		'creativee-obsidian' => array(
+			'label'        => __( 'Creativee Obsidian (Default)', 'creativee' ),
+			'description'  => __( 'Dark architectural workshop canvas matching Creativee Studio & Ice Blue Metallic Daihatsu Ayla X.', 'creativee' ),
 			'is_dark'      => 1,
 			'borderless'   => 0,
 			'ambient_glow' => 1,
@@ -32,8 +32,8 @@ function komara_forged_get_presets() {
 			'muted'        => '#94a3b8',
 		),
 		'ice-glass'       => array(
-			'label'        => __( 'Ice Glass', 'komara-forged' ),
-			'description'  => __( 'Translucent light showroom glass inspired by Ice Blue Metallic clearcoat.', 'komara-forged' ),
+			'label'        => __( 'Ice Glass', 'creativee' ),
+			'description'  => __( 'Translucent light showroom glass inspired by Ice Blue Metallic clearcoat.', 'creativee' ),
 			'is_dark'      => 0,
 			'borderless'   => 1,
 			'ambient_glow' => 1,
@@ -49,8 +49,8 @@ function komara_forged_get_presets() {
 			'muted'        => '#475569',
 		),
 		'default-white'   => array(
-			'label'        => __( 'Default White', 'komara-forged' ),
-			'description'  => __( 'Crisp architectural gallery white with high-contrast slate typography.', 'komara-forged' ),
+			'label'        => __( 'Default White', 'creativee' ),
+			'description'  => __( 'Crisp architectural gallery white with high-contrast slate typography.', 'creativee' ),
 			'is_dark'      => 0,
 			'borderless'   => 0,
 			'ambient_glow' => 0,
@@ -66,8 +66,8 @@ function komara_forged_get_presets() {
 			'muted'        => '#475569',
 		),
 		'flat-box'        => array(
-			'label'        => __( 'Flat Box', 'komara-forged' ),
-			'description'  => __( 'Sharp 0px geometric technical specification blueprint framing.', 'komara-forged' ),
+			'label'        => __( 'Flat Box', 'creativee' ),
+			'description'  => __( 'Sharp 0px geometric technical specification blueprint framing.', 'creativee' ),
 			'is_dark'      => 0,
 			'borderless'   => 0,
 			'ambient_glow' => 0,
@@ -90,12 +90,12 @@ function komara_forged_get_presets() {
  *
  * @return array<string, mixed>
  */
-function komara_forged_get_default_options() {
-	$presets = komara_forged_get_presets();
-	$base    = $presets['forged-obsidian'];
+function creativee_get_default_options() {
+	$presets = creativee_get_presets();
+	$base    = $presets['creativee-obsidian'];
 
 	return array(
-		'preset'         => 'forged-obsidian',
+		'preset'         => 'creativee-obsidian',
 		'sidebar'        => 'right',
 		'borderless'     => $base['borderless'],
 		'ambient_glow'   => $base['ambient_glow'],
@@ -109,9 +109,9 @@ function komara_forged_get_default_options() {
 		'heading'        => $base['heading'],
 		'body'           => $base['body'],
 		'muted'          => $base['muted'],
-		'hero_title'     => __( 'DAIHATSU AYLA X', 'komara-forged' ),
-		'hero_subtitle'  => __( 'Ice Blue Metallic — Forged Architectural Studio Experience', 'komara-forged' ),
-		'contact_email'  => 'studio@komara.build',
+		'hero_title'     => __( 'DAIHATSU AYLA X', 'creativee' ),
+		'hero_subtitle'  => __( 'Ice Blue Metallic — Creativee Architectural Studio Experience', 'creativee' ),
+		'contact_email'  => 'studio@creativee.build',
 		'show_more_feed' => 1,
 	);
 }
@@ -121,9 +121,9 @@ function komara_forged_get_default_options() {
  *
  * @return array<string, mixed>
  */
-function komara_forged_get_options() {
-	$defaults = komara_forged_get_default_options();
-	$saved    = get_option( 'komara_forged_options', array() );
+function creativee_get_options() {
+	$defaults = creativee_get_default_options();
+	$saved    = get_option( 'creativee_options', array() );
 	if ( ! is_array( $saved ) ) {
 		$saved = array();
 	}
@@ -137,7 +137,7 @@ function komara_forged_get_options() {
  * @param array<string, mixed> $opts Theme options.
  * @return bool
  */
-function komara_forged_is_dark_canvas( $opts ) {
+function creativee_is_dark_canvas( $opts ) {
 	$hex = ltrim( (string) $opts['canvas_bg'], '#' );
 	if ( 3 === strlen( $hex ) ) {
 		$hex = $hex[0] . $hex[0] . $hex[1] . $hex[1] . $hex[2] . $hex[2];
@@ -160,7 +160,7 @@ function komara_forged_is_dark_canvas( $opts ) {
  * @param float  $alpha Opacity between 0 and 1.
  * @return string
  */
-function komara_forged_hex_to_rgba( $hex, $alpha ) {
+function creativee_hex_to_rgba( $hex, $alpha ) {
 	$clean = ltrim( (string) $hex, '#' );
 	if ( 3 === strlen( $clean ) ) {
 		$clean = $clean[0] . $clean[0] . $clean[1] . $clean[1] . $clean[2] . $clean[2];
@@ -177,14 +177,14 @@ function komara_forged_hex_to_rgba( $hex, $alpha ) {
 }
 
 /**
- * Sanitize Komara Forged theme options.
+ * Sanitize Creativee theme options.
  *
  * @param mixed $input Raw option array.
  * @return array<string, mixed>
  */
-function komara_forged_sanitize_options( $input ) {
-	$defaults = komara_forged_get_default_options();
-	$presets  = komara_forged_get_presets();
+function creativee_sanitize_options( $input ) {
+	$defaults = creativee_get_default_options();
+	$presets  = creativee_get_presets();
 	$raw      = is_array( $input ) ? $input : array();
 	$out      = array();
 
@@ -222,34 +222,34 @@ function komara_forged_sanitize_options( $input ) {
  *
  * @return void
  */
-function komara_forged_register_settings() {
+function creativee_register_settings() {
 	register_setting(
-		'komara_forged_settings_group',
-		'komara_forged_options',
+		'creativee_settings_group',
+		'creativee_options',
 		array(
 			'type'              => 'array',
-			'sanitize_callback' => 'komara_forged_sanitize_options',
-			'default'           => komara_forged_get_default_options(),
+			'sanitize_callback' => 'creativee_sanitize_options',
+			'default'           => creativee_get_default_options(),
 		)
 	);
 }
-add_action( 'admin_init', 'komara_forged_register_settings' );
+add_action( 'admin_init', 'creativee_register_settings' );
 
 /**
- * Register Appearance -> Komara Forged Settings page.
+ * Register Appearance -> Creativee Settings page.
  *
  * @return void
  */
-function komara_forged_add_settings_page() {
+function creativee_add_settings_page() {
 	add_theme_page(
-		__( 'Komara Forged Settings', 'komara-forged' ),
-		__( 'Komara Forged Settings', 'komara-forged' ),
+		__( 'Creativee Settings', 'creativee' ),
+		__( 'Creativee Settings', 'creativee' ),
 		'edit_theme_options',
-		'komara-forged-settings',
-		'komara_forged_render_settings_page'
+		'creativee-settings',
+		'creativee_render_settings_page'
 	);
 }
-add_action( 'admin_menu', 'komara_forged_add_settings_page' );
+add_action( 'admin_menu', 'creativee_add_settings_page' );
 
 /**
  * Enqueue scoped assets for the theme settings screen only.
@@ -257,8 +257,8 @@ add_action( 'admin_menu', 'komara_forged_add_settings_page' );
  * @param string $hook_suffix Current admin page hook.
  * @return void
  */
-function komara_forged_enqueue_admin_assets( $hook_suffix ) {
-	if ( 'appearance_page_komara-forged-settings' !== $hook_suffix ) {
+function creativee_enqueue_admin_assets( $hook_suffix ) {
+	if ( 'appearance_page_creativee-settings' !== $hook_suffix ) {
 		return;
 	}
 
@@ -266,170 +266,170 @@ function komara_forged_enqueue_admin_assets( $hook_suffix ) {
 	wp_enqueue_media();
 
 	wp_enqueue_style(
-		'komara-forged-admin',
+		'creativee-admin',
 		get_template_directory_uri() . '/assets/css/admin.css',
 		array( 'wp-color-picker' ),
-		KOMARA_FORGED_VERSION
+		CREATIVEE_VERSION
 	);
 
 	wp_enqueue_script(
-		'komara-forged-admin',
+		'creativee-admin',
 		get_template_directory_uri() . '/assets/js/admin.js',
 		array( 'jquery', 'wp-color-picker' ),
-		KOMARA_FORGED_VERSION,
+		CREATIVEE_VERSION,
 		true
 	);
 
 	wp_localize_script(
-		'komara-forged-admin',
-		'komaraForgedAdmin',
+		'creativee-admin',
+		'creativeeAdmin',
 		array(
-			'presets' => komara_forged_get_presets(),
+			'presets' => creativee_get_presets(),
 			'i18n'    => array(
-				'applied' => __( 'Preset tokens loaded. Save Changes to publish.', 'komara-forged' ),
+				'applied' => __( 'Preset tokens loaded. Save Changes to publish.', 'creativee' ),
 			),
 		)
 	);
 }
-add_action( 'admin_enqueue_scripts', 'komara_forged_enqueue_admin_assets' );
+add_action( 'admin_enqueue_scripts', 'creativee_enqueue_admin_assets' );
 
 /**
- * Render the Appearance -> Komara Forged Settings admin screen.
+ * Render the Appearance -> Creativee Settings admin screen.
  *
  * @return void
  */
-function komara_forged_render_settings_page() {
+function creativee_render_settings_page() {
 	if ( ! current_user_can( 'edit_theme_options' ) ) {
 		return;
 	}
 
-	$opts    = komara_forged_get_options();
-	$presets = komara_forged_get_presets();
+	$opts    = creativee_get_options();
+	$presets = creativee_get_presets();
 	?>
-	<div class="wrap kf-admin-wrap">
-		<header class="kf-admin-header">
+	<div class="wrap creativee-admin-wrap">
+		<header class="creativee-admin-header">
 			<div>
-				<h1><?php esc_html_e( 'Komara Forged Studio Settings', 'komara-forged' ); ?></h1>
-				<p class="kf-admin-subtitle"><?php esc_html_e( 'Configure visual presets, surface geometry, WCAG AA color tokens, sidebar layout, and Daihatsu Ayla X workshop presentation.', 'komara-forged' ); ?></p>
+				<h1><?php esc_html_e( 'Creativee Studio Settings', 'creativee' ); ?></h1>
+				<p class="creativee-admin-subtitle"><?php esc_html_e( 'Configure visual presets, surface geometry, WCAG AA color tokens, sidebar layout, and Daihatsu Ayla X workshop presentation.', 'creativee' ); ?></p>
 			</div>
-			<span class="kf-admin-badge"><?php echo esc_html( sprintf( 'v%s', KOMARA_FORGED_VERSION ) ); ?></span>
+			<span class="creativee-admin-badge"><?php echo esc_html( sprintf( 'v%s', CREATIVEE_VERSION ) ); ?></span>
 		</header>
 
 		<?php settings_errors(); ?>
 
-		<form method="post" action="options.php" class="kf-admin-form">
-			<?php settings_fields( 'komara_forged_settings_group' ); ?>
+		<form method="post" action="options.php" class="creativee-admin-form">
+			<?php settings_fields( 'creativee_settings_group' ); ?>
 
-			<section class="kf-admin-card">
-				<h2><?php esc_html_e( '1. One-Click Design Presets', 'komara-forged' ); ?></h2>
-				<p class="description" id="kf-preset-status" aria-live="polite"><?php esc_html_e( 'Choose a base studio visual style. All sliders and color pickers below synchronize automatically.', 'komara-forged' ); ?></p>
-				<div class="kf-preset-grid" role="radiogroup" aria-label="<?php esc_attr_e( 'Design Presets', 'komara-forged' ); ?>">
+			<section class="creativee-admin-card">
+				<h2><?php esc_html_e( '1. One-Click Design Presets', 'creativee' ); ?></h2>
+				<p class="description" id="creativee-preset-status" aria-live="polite"><?php esc_html_e( 'Choose a base studio visual style. All sliders and color pickers below synchronize automatically.', 'creativee' ); ?></p>
+				<div class="creativee-preset-grid" role="radiogroup" aria-label="<?php esc_attr_e( 'Design Presets', 'creativee' ); ?>">
 					<?php foreach ( $presets as $preset_key => $preset_data ) : ?>
-						<label class="kf-preset-tile <?php echo ( $opts['preset'] === $preset_key ) ? 'is-selected' : ''; ?>">
+						<label class="creativee-preset-tile <?php echo ( $opts['preset'] === $preset_key ) ? 'is-selected' : ''; ?>">
 							<input
 								type="radio"
-								name="komara_forged_options[preset]"
+								name="creativee_options[preset]"
 								value="<?php echo esc_attr( $preset_key ); ?>"
-								class="kf-preset-radio"
+								class="creativee-preset-radio"
 								<?php checked( $opts['preset'], $preset_key ); ?>
 							/>
-							<span class="kf-preset-swatches" aria-hidden="true">
+							<span class="creativee-preset-swatches" aria-hidden="true">
 								<span style="background:<?php echo esc_attr( $preset_data['canvas_bg'] ); ?>;"></span>
 								<span style="background:<?php echo esc_attr( $preset_data['surface_bg'] ); ?>;"></span>
 								<span style="background:<?php echo esc_attr( $preset_data['accent'] ); ?>;"></span>
 							</span>
-							<strong class="kf-preset-name"><?php echo esc_html( $preset_data['label'] ); ?></strong>
-							<span class="kf-preset-desc"><?php echo esc_html( $preset_data['description'] ); ?></span>
+							<strong class="creativee-preset-name"><?php echo esc_html( $preset_data['label'] ); ?></strong>
+							<span class="creativee-preset-desc"><?php echo esc_html( $preset_data['description'] ); ?></span>
 						</label>
 					<?php endforeach; ?>
 				</div>
 			</section>
 
-			<section class="kf-admin-card">
-				<h2><?php esc_html_e( '2. Layout, Glass & Surface Controls', 'komara-forged' ); ?></h2>
+			<section class="creativee-admin-card">
+				<h2><?php esc_html_e( '2. Layout, Glass & Surface Controls', 'creativee' ); ?></h2>
 				<table class="form-table" role="presentation">
 					<tr>
-						<th scope="row"><label for="kf-sidebar"><?php esc_html_e( 'Blog & Archive Sidebar', 'komara-forged' ); ?></label></th>
+						<th scope="row"><label for="creativee-sidebar"><?php esc_html_e( 'Blog & Archive Sidebar', 'creativee' ); ?></label></th>
 						<td>
-							<select id="kf-sidebar" name="komara_forged_options[sidebar]">
-								<option value="right" <?php selected( $opts['sidebar'], 'right' ); ?>><?php esc_html_e( 'Right Sidebar', 'komara-forged' ); ?></option>
-								<option value="left" <?php selected( $opts['sidebar'], 'left' ); ?>><?php esc_html_e( 'Left Sidebar', 'komara-forged' ); ?></option>
-								<option value="none" <?php selected( $opts['sidebar'], 'none' ); ?>><?php esc_html_e( 'No Sidebar (Single Column)', 'komara-forged' ); ?></option>
+							<select id="creativee-sidebar" name="creativee_options[sidebar]">
+								<option value="right" <?php selected( $opts['sidebar'], 'right' ); ?>><?php esc_html_e( 'Right Sidebar', 'creativee' ); ?></option>
+								<option value="left" <?php selected( $opts['sidebar'], 'left' ); ?>><?php esc_html_e( 'Left Sidebar', 'creativee' ); ?></option>
+								<option value="none" <?php selected( $opts['sidebar'], 'none' ); ?>><?php esc_html_e( 'No Sidebar (Single Column)', 'creativee' ); ?></option>
 							</select>
 						</td>
 					</tr>
 					<tr>
-						<th scope="row"><?php esc_html_e( 'Surface Framing', 'komara-forged' ); ?></th>
+						<th scope="row"><?php esc_html_e( 'Surface Framing', 'creativee' ); ?></th>
 						<td>
-							<label class="kf-check-row">
-								<input type="checkbox" id="kf-borderless" name="komara_forged_options[borderless]" value="1" <?php checked( $opts['borderless'], 1 ); ?> />
-								<?php esc_html_e( 'Enable Non-Border surface mode (retains accessible input borders)', 'komara-forged' ); ?>
+							<label class="creativee-check-row">
+								<input type="checkbox" id="creativee-borderless" name="creativee_options[borderless]" value="1" <?php checked( $opts['borderless'], 1 ); ?> />
+								<?php esc_html_e( 'Enable Non-Border surface mode (retains accessible input borders)', 'creativee' ); ?>
 							</label>
 							<br />
-							<label class="kf-check-row">
-								<input type="checkbox" id="kf-ambient-glow" name="komara_forged_options[ambient_glow]" value="1" <?php checked( $opts['ambient_glow'], 1 ); ?> />
-								<?php esc_html_e( 'Enable smooth radial ambient studio glow behind frosted glass', 'komara-forged' ); ?>
+							<label class="creativee-check-row">
+								<input type="checkbox" id="creativee-ambient-glow" name="creativee_options[ambient_glow]" value="1" <?php checked( $opts['ambient_glow'], 1 ); ?> />
+								<?php esc_html_e( 'Enable smooth radial ambient studio glow behind frosted glass', 'creativee' ); ?>
 							</label>
 							<br />
-							<label class="kf-check-row">
-								<input type="checkbox" id="kf-more-feed" name="komara_forged_options[show_more_feed]" value="1" <?php checked( $opts['show_more_feed'], 1 ); ?> />
-								<?php esc_html_e( 'Show Editorial Stories showcase band above footer', 'komara-forged' ); ?>
+							<label class="creativee-check-row">
+								<input type="checkbox" id="creativee-more-feed" name="creativee_options[show_more_feed]" value="1" <?php checked( $opts['show_more_feed'], 1 ); ?> />
+								<?php esc_html_e( 'Show Editorial Stories showcase band above footer', 'creativee' ); ?>
 							</label>
 						</td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="kf-box-radius"><?php esc_html_e( 'Corner Radius', 'komara-forged' ); ?></label></th>
+						<th scope="row"><label for="creativee-box-radius"><?php esc_html_e( 'Corner Radius', 'creativee' ); ?></label></th>
 						<td>
-							<div class="kf-range-row">
-								<input type="range" id="kf-box-radius" name="komara_forged_options[box_radius]" min="0" max="24" value="<?php echo esc_attr( $opts['box_radius'] ); ?>" data-unit="px" />
-								<output for="kf-box-radius"><?php echo esc_html( $opts['box_radius'] ); ?>px</output>
+							<div class="creativee-range-row">
+								<input type="range" id="creativee-box-radius" name="creativee_options[box_radius]" min="0" max="24" value="<?php echo esc_attr( $opts['box_radius'] ); ?>" data-unit="px" />
+								<output for="creativee-box-radius"><?php echo esc_html( $opts['box_radius'] ); ?>px</output>
 							</div>
 						</td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="kf-glass-alpha"><?php esc_html_e( 'Glass Surface Opacity', 'komara-forged' ); ?></label></th>
+						<th scope="row"><label for="creativee-glass-alpha"><?php esc_html_e( 'Glass Surface Opacity', 'creativee' ); ?></label></th>
 						<td>
-							<div class="kf-range-row">
-								<input type="range" id="kf-glass-alpha" name="komara_forged_options[glass_alpha]" min="5" max="100" value="<?php echo esc_attr( $opts['glass_alpha'] ); ?>" data-unit="%" />
-								<output for="kf-glass-alpha"><?php echo esc_html( $opts['glass_alpha'] ); ?>%</output>
+							<div class="creativee-range-row">
+								<input type="range" id="creativee-glass-alpha" name="creativee_options[glass_alpha]" min="5" max="100" value="<?php echo esc_attr( $opts['glass_alpha'] ); ?>" data-unit="%" />
+								<output for="creativee-glass-alpha"><?php echo esc_html( $opts['glass_alpha'] ); ?>%</output>
 							</div>
 						</td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="kf-glass-blur"><?php esc_html_e( 'Backdrop Blur Strength', 'komara-forged' ); ?></label></th>
+						<th scope="row"><label for="creativee-glass-blur"><?php esc_html_e( 'Backdrop Blur Strength', 'creativee' ); ?></label></th>
 						<td>
-							<div class="kf-range-row">
-								<input type="range" id="kf-glass-blur" name="komara_forged_options[glass_blur]" min="0" max="32" value="<?php echo esc_attr( $opts['glass_blur'] ); ?>" data-unit="px" />
-								<output for="kf-glass-blur"><?php echo esc_html( $opts['glass_blur'] ); ?>px</output>
+							<div class="creativee-range-row">
+								<input type="range" id="creativee-glass-blur" name="creativee_options[glass_blur]" min="0" max="32" value="<?php echo esc_attr( $opts['glass_blur'] ); ?>" data-unit="px" />
+								<output for="creativee-glass-blur"><?php echo esc_html( $opts['glass_blur'] ); ?>px</output>
 							</div>
 						</td>
 					</tr>
 				</table>
 			</section>
 
-			<section class="kf-admin-card">
-				<h2><?php esc_html_e( '3. Color Tokens (WCAG AA Defaults)', 'komara-forged' ); ?></h2>
-				<div class="kf-color-grid">
+			<section class="creativee-admin-card">
+				<h2><?php esc_html_e( '3. Color Tokens (WCAG AA Defaults)', 'creativee' ); ?></h2>
+				<div class="creativee-color-grid">
 					<?php
 					$color_fields = array(
-						'canvas_bg'    => __( 'Canvas Background', 'komara-forged' ),
-						'surface_bg'   => __( 'Surface / Glass Tint', 'komara-forged' ),
-						'accent'       => __( 'Primary Accent', 'komara-forged' ),
-						'accent_hover' => __( 'Hover / Metallic Accent', 'komara-forged' ),
-						'heading'      => __( 'Heading Text', 'komara-forged' ),
-						'body'         => __( 'Body Text', 'komara-forged' ),
-						'muted'        => __( 'Muted Metadata Text', 'komara-forged' ),
+						'canvas_bg'    => __( 'Canvas Background', 'creativee' ),
+						'surface_bg'   => __( 'Surface / Glass Tint', 'creativee' ),
+						'accent'       => __( 'Primary Accent', 'creativee' ),
+						'accent_hover' => __( 'Hover / Metallic Accent', 'creativee' ),
+						'heading'      => __( 'Heading Text', 'creativee' ),
+						'body'         => __( 'Body Text', 'creativee' ),
+						'muted'        => __( 'Muted Metadata Text', 'creativee' ),
 					);
 					foreach ( $color_fields as $ckey => $clabel ) :
 						?>
-						<div class="kf-color-item">
-							<label for="kf-color-<?php echo esc_attr( $ckey ); ?>"><?php echo esc_html( $clabel ); ?></label>
+						<div class="creativee-color-item">
+							<label for="creativee-color-<?php echo esc_attr( $ckey ); ?>"><?php echo esc_html( $clabel ); ?></label>
 							<input
 								type="text"
-								id="kf-color-<?php echo esc_attr( $ckey ); ?>"
-								name="komara_forged_options[<?php echo esc_attr( $ckey ); ?>]"
+								id="creativee-color-<?php echo esc_attr( $ckey ); ?>"
+								name="creativee_options[<?php echo esc_attr( $ckey ); ?>]"
 								value="<?php echo esc_attr( $opts[ $ckey ] ); ?>"
-								class="kf-color-field"
+								class="creativee-color-field"
 								data-color-key="<?php echo esc_attr( $ckey ); ?>"
 							/>
 						</div>
@@ -437,25 +437,25 @@ function komara_forged_render_settings_page() {
 				</div>
 			</section>
 
-			<section class="kf-admin-card">
-				<h2><?php esc_html_e( '4. Studio Front Page Copy', 'komara-forged' ); ?></h2>
+			<section class="creativee-admin-card">
+				<h2><?php esc_html_e( '4. Studio Front Page Copy', 'creativee' ); ?></h2>
 				<table class="form-table" role="presentation">
 					<tr>
-						<th scope="row"><label for="kf-hero-title"><?php esc_html_e( 'Studio Hero Headline', 'komara-forged' ); ?></label></th>
-						<td><input type="text" id="kf-hero-title" name="komara_forged_options[hero_title]" value="<?php echo esc_attr( $opts['hero_title'] ); ?>" class="regular-text" /></td>
+						<th scope="row"><label for="creativee-hero-title"><?php esc_html_e( 'Studio Hero Headline', 'creativee' ); ?></label></th>
+						<td><input type="text" id="creativee-hero-title" name="creativee_options[hero_title]" value="<?php echo esc_attr( $opts['hero_title'] ); ?>" class="regular-text" /></td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="kf-hero-subtitle"><?php esc_html_e( 'Studio Hero Subtitle', 'komara-forged' ); ?></label></th>
-						<td><input type="text" id="kf-hero-subtitle" name="komara_forged_options[hero_subtitle]" value="<?php echo esc_attr( $opts['hero_subtitle'] ); ?>" class="large-text" /></td>
+						<th scope="row"><label for="creativee-hero-subtitle"><?php esc_html_e( 'Studio Hero Subtitle', 'creativee' ); ?></label></th>
+						<td><input type="text" id="creativee-hero-subtitle" name="creativee_options[hero_subtitle]" value="<?php echo esc_attr( $opts['hero_subtitle'] ); ?>" class="large-text" /></td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="kf-contact-email"><?php esc_html_e( 'Studio Contact Email', 'komara-forged' ); ?></label></th>
-						<td><input type="email" id="kf-contact-email" name="komara_forged_options[contact_email]" value="<?php echo esc_attr( $opts['contact_email'] ); ?>" class="regular-text" /></td>
+						<th scope="row"><label for="creativee-contact-email"><?php esc_html_e( 'Studio Contact Email', 'creativee' ); ?></label></th>
+						<td><input type="email" id="creativee-contact-email" name="creativee_options[contact_email]" value="<?php echo esc_attr( $opts['contact_email'] ); ?>" class="regular-text" /></td>
 					</tr>
 				</table>
 			</section>
 
-			<?php submit_button( __( 'Save Studio Settings', 'komara-forged' ) ); ?>
+			<?php submit_button( __( 'Save Studio Settings', 'creativee' ) ); ?>
 		</form>
 	</div>
 	<?php
@@ -466,18 +466,18 @@ function komara_forged_render_settings_page() {
  *
  * @return string
  */
-function komara_forged_build_dynamic_css() {
-	$opts      = komara_forged_get_options();
+function creativee_build_dynamic_css() {
+	$opts      = creativee_get_options();
 	$font_base = esc_url( get_template_directory_uri() . '/assets/fonts/' );
-	$is_dark   = komara_forged_is_dark_canvas( $opts );
+	$is_dark   = creativee_is_dark_canvas( $opts );
 
 	$alpha         = max( 0.05, min( 1.0, ( (int) $opts['glass_alpha'] ) / 100 ) );
-	$surface_rgba  = komara_forged_hex_to_rgba( $opts['surface_bg'], $alpha );
+	$surface_rgba  = creativee_hex_to_rgba( $opts['surface_bg'], $alpha );
 	$surface_solid = $opts['surface_bg'];
 	$border_col    = $is_dark ? 'rgba(255, 255, 255, 0.12)' : 'rgba(15, 23, 42, 0.12)';
 	$border_strong = $is_dark ? 'rgba(255, 255, 255, 0.24)' : 'rgba(15, 23, 42, 0.24)';
 	$input_bg      = $is_dark ? 'rgba(255, 255, 255, 0.05)' : 'rgba(15, 23, 42, 0.04)';
-	$header_bg     = $is_dark ? 'rgba(1, 5, 8, 0.72)' : komara_forged_hex_to_rgba( $opts['surface_bg'], 0.86 );
+	$header_bg     = $is_dark ? 'rgba(1, 5, 8, 0.72)' : creativee_hex_to_rgba( $opts['surface_bg'], 0.86 );
 	$shadow_col    = $is_dark ? 'rgba(0, 0, 0, 0.45)' : 'rgba(15, 23, 42, 0.08)';
 
 	$css  = "@font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url('{$font_base}manrope-variable-latin.woff2') format('woff2');}";
@@ -485,7 +485,7 @@ function komara_forged_build_dynamic_css() {
 	$css .= "@font-face{font-family:'Syne';font-style:normal;font-weight:400 800;font-display:swap;src:url('{$font_base}syne-variable-latin.woff2') format('woff2');}";
 
 	$css .= sprintf(
-		':root{--kf-canvas:%1$s;--kf-surface:%2$s;--kf-surface-solid:%3$s;--kf-header-bg:%4$s;--kf-accent:%5$s;--kf-accent-hover:%6$s;--kf-ice:#8fafd4;--kf-heading:%7$s;--kf-body:%8$s;--kf-muted:%9$s;--kf-border:%10$s;--kf-border-strong:%11$s;--kf-input-bg:%12$s;--kf-shadow:%13$s;--kf-radius:%14$dpx;--kf-blur:%15$dpx;--kf-font-display:\'Unbounded\',\'Syne\',sans-serif;--kf-font-body:\'Manrope\',system-ui,-apple-system,sans-serif;}',
+		':root{--creativee-canvas:%1$s;--creativee-surface:%2$s;--creativee-surface-solid:%3$s;--creativee-header-bg:%4$s;--creativee-accent:%5$s;--creativee-accent-hover:%6$s;--creativee-ice:#8fafd4;--creativee-heading:%7$s;--creativee-body:%8$s;--creativee-muted:%9$s;--creativee-border:%10$s;--creativee-border-strong:%11$s;--creativee-input-bg:%12$s;--creativee-shadow:%13$s;--creativee-radius:%14$dpx;--creativee-blur:%15$dpx;--creativee-font-display:\'Unbounded\',\'Syne\',sans-serif;--creativee-font-body:\'Manrope\',system-ui,-apple-system,sans-serif;}',
 		esc_attr( $opts['canvas_bg'] ),
 		$surface_rgba,
 		esc_attr( $surface_solid ),

@@ -1,5 +1,5 @@
 /**
- * Komara Forged — Block Editor & Classic Editor Styles
+ * Creativee — Block Editor & Classic Editor Styles
  * Mirrors front-end typography and registered custom block styles.
  */
 
@@ -18,7 +18,7 @@ h4 {
 	letter-spacing: -0.02em;
 }
 
-.is-style-komara-forged-obsidian-glass {
+.is-style-creativee-obsidian-glass {
 	padding: 24px 28px;
 	background: #060e14;
 	color: #f8fafc;
@@ -26,13 +26,13 @@ h4 {
 	border-radius: 8px;
 }
 
-.is-style-komara-forged-obsidian-glass h2,
-.is-style-komara-forged-obsidian-glass h3,
-.is-style-komara-forged-obsidian-glass p {
+.is-style-creativee-obsidian-glass h2,
+.is-style-creativee-obsidian-glass h3,
+.is-style-creativee-obsidian-glass p {
 	color: #f8fafc;
 }
 
-.is-style-komara-forged-studio-quote {
+.is-style-creativee-studio-quote {
 	padding: 20px 26px;
 	border-left: 3px solid #2563eb;
 	background: rgba(143, 175, 212, 0.12);

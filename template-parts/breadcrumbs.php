@@ -2,25 +2,25 @@
 /**
  * Accessible presentational breadcrumb trail template part.
  *
- * @package Komara_Forged
+ * @package Creativee
  */
 
 defined( 'ABSPATH' ) || exit;
 
-$komara_forged_crumbs = komara_forged_get_breadcrumb_items();
-if ( empty( $komara_forged_crumbs ) ) {
+$creativee_crumbs = creativee_get_breadcrumb_items();
+if ( empty( $creativee_crumbs ) ) {
 	return;
 }
-$komara_forged_total = count( $komara_forged_crumbs );
+$creativee_total = count( $creativee_crumbs );
 ?>
-<nav class="kf-breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'komara-forged' ); ?>">
-	<ol class="kf-breadcrumbs-list">
-		<?php foreach ( $komara_forged_crumbs as $komara_forged_i => $komara_forged_crumb ) : ?>
-			<li class="kf-breadcrumbs-item">
-				<?php if ( ! empty( $komara_forged_crumb['url'] ) && ( $komara_forged_i + 1 ) < $komara_forged_total ) : ?>
-					<a href="<?php echo esc_url( $komara_forged_crumb['url'] ); ?>"><?php echo esc_html( $komara_forged_crumb['label'] ); ?></a>
+<nav class="creativee-breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'creativee' ); ?>">
+	<ol class="creativee-breadcrumbs-list">
+		<?php foreach ( $creativee_crumbs as $creativee_i => $creativee_crumb ) : ?>
+			<li class="creativee-breadcrumbs-item">
+				<?php if ( ! empty( $creativee_crumb['url'] ) && ( $creativee_i + 1 ) < $creativee_total ) : ?>
+					<a href="<?php echo esc_url( $creativee_crumb['url'] ); ?>"><?php echo esc_html( $creativee_crumb['label'] ); ?></a>
 				<?php else : ?>
-					<span aria-current="page"><?php echo esc_html( $komara_forged_crumb['label'] ); ?></span>
+					<span aria-current="page"><?php echo esc_html( $creativee_crumb['label'] ); ?></span>
 				<?php endif; ?>
 			</li>
 		<?php endforeach; ?>
