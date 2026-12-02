@@ -1,0 +1,16 @@
+# Komara Forged — Daihatsu Ayla X Studio
+
+> Architectural 3D automotive workshop showcase redesigned around the Ice Blue Metallic first-generation Daihatsu Ayla Type X. Developed by Komara.
+
+## Live Experience
+- Website: https://arramuse-lab.github.io/Creativee/
+- WordPress Theme Repository: https://github.com/arramuse-lab/Creativee
+
+## Featured Vehicle
+- Model: Daihatsu Ayla Type X (First Generation, 5-Door Compact Hatchback)
+- Finish: Light Ice Blue Metallic
+- Signature Details: Trapezoidal matte-black multi-bar grille with U-shaped chrome surround, oval stylized 'A' hood emblem, swept crystal multi-reflector halogen headlamps, chrome-bezel round front fog lamps, horizontal chrome lower side door molding, dark recessed lift-up flap handles, blacked-out B-pillars, integrated rear roof spoiler, and 14-inch 6-spoke silver star alloy wheels.
+- Powertrain: 998 cc 1KR-DE 3-Cylinder Inline DOHC EFI (65 PS / 86 Nm)
+
+## Attribution
+- Developed by Komara

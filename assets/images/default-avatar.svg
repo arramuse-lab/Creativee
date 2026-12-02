@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Komara Studio Avatar">
+  <defs>
+    <linearGradient id="kfAvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1622"/>
+      <stop offset="100%" stop-color="#192f46"/>
+    </linearGradient>
+    <linearGradient id="kfAvAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bbf6e2"/>
+      <stop offset="100%" stop-color="#8fafd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#kfAvBg)"/>
+  <circle cx="60" cy="46" r="18" fill="url(#kfAvAccent)" opacity="0.92"/>
+  <path d="M26 102c4-20 18-30 34-30s30 10 34 30" fill="url(#kfAvAccent)" opacity="0.72"/>
+</svg>
