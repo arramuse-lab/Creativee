@@ -1,0 +1,922 @@
+# Copyright (C) 2026 Komara
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Komara Forged 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arramuse-lab/Creativee/issues\n"
+"POT-Creation-Date: 2026-12-02 12:37+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: komara-forged\n"
+
+#: 404.php:15
+msgid "ERROR 404 / BAY NOT FOUND"
+msgstr ""
+
+#: 404.php:16
+msgid "This workshop bay is empty"
+msgstr ""
+
+#: 404.php:18
+msgid "The page you requested has moved or no longer exists. Search the studio archive or return to the Daihatsu Ayla X showroom."
+msgstr ""
+
+#: 404.php:23
+msgid "Return to Studio"
+msgstr ""
+
+#: archive.php:17
+msgid "ARCHIVE"
+msgstr ""
+
+#: archive.php:44 index.php:53 search.php:53 template-parts/studio-showcase.php:259
+msgid "Previous"
+msgstr ""
+
+#: archive.php:45 index.php:54 search.php:54
+msgid "Next"
+msgstr ""
+
+#: archive.php:51
+msgid "Nothing found in this archive"
+msgstr ""
+
+#: archive.php:52
+msgid "Use the search box below to locate another studio article."
+msgstr ""
+
+#. translators: %s: number of comments.
+#: comments.php:22
+msgid "%s Studio Note"
+msgid_plural "%s Studio Notes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:44
+msgid "Older comments"
+msgstr ""
+
+#: comments.php:45
+msgid "Newer comments"
+msgstr ""
+
+#: comments.php:51
+msgid "Comments are closed for this entry."
+msgstr ""
+
+#: footer.php:28 inc/setup.php:88
+msgid "Footer Navigation"
+msgstr ""
+
+#. translators: 1: current year, 2: site name.
+#: footer.php:53
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#: footer.php:61
+msgid "Developed by Komara"
+msgstr ""
+
+#: header.php:26
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:52 inc/setup.php:86
+msgid "Primary Navigation"
+msgstr ""
+
+#: header.php:74
+msgid "Toggle search"
+msgstr ""
+
+#: header.php:85
+msgid "Toggle navigation menu"
+msgstr ""
+
+#: index.php:18 template-parts/more-stories.php:33
+msgid "STUDIO JOURNAL"
+msgstr ""
+
+#: index.php:24
+msgid "Workshop Dispatches"
+msgstr ""
+
+#: index.php:60
+msgid "No entries published yet"
+msgstr ""
+
+#: index.php:61
+msgid "Try searching the studio archive or return to the main Daihatsu Ayla X showroom."
+msgstr ""
+
+#: page.php:49
+msgid "Page sections"
+msgstr ""
+
+#: page.php:49 single.php:74
+msgid "Pages:"
+msgstr ""
+
+#: search.php:17
+msgid "SEARCH RESULTS"
+msgstr ""
+
+#. translators: %s: search query string.
+#: search.php:23
+msgid "Results for “%s”"
+msgstr ""
+
+#: search.php:60
+msgid "No matching studio entries"
+msgstr ""
+
+#: search.php:61
+msgid "Refine your search query or browse the Daihatsu Ayla X workshop showroom."
+msgstr ""
+
+#: searchform.php:19
+msgid "Search articles, vehicle specifications, and studio showcase entries."
+msgstr ""
+
+#: searchform.php:22
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:28
+msgid "Search studio journal & specs…"
+msgstr ""
+
+#: searchform.php:32
+msgid "Submit search"
+msgstr ""
+
+#: searchform.php:34
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:15 inc/setup.php:102
+msgid "Studio Sidebar"
+msgstr ""
+
+#: sidebar.php:20
+msgid "Studio Specification"
+msgstr ""
+
+#: sidebar.php:21
+msgid "Daihatsu Ayla Type X — Ice Blue Metallic with chrome-framed multi-bar grille, crystal halogen headlamps, and 14-inch 6-spoke silver alloys."
+msgstr ""
+
+#: sidebar.php:24
+msgid "Search Archive"
+msgstr ""
+
+#. translators: %s: author display name.
+#: single.php:41
+msgid "By %s"
+msgstr ""
+
+#: single.php:74
+msgid "Post pages"
+msgstr ""
+
+#: single.php:96
+msgid "Previous Dispatch"
+msgstr ""
+
+#: single.php:97
+msgid "Next Dispatch"
+msgstr ""
+
+#: inc/admin-notice.php:72
+msgid "Welcome to Komara Forged."
+msgstr ""
+
+#: inc/admin-notice.php:73
+msgid "Customize your Forged Obsidian studio presets, surface lighting, and navigation menus to match your Daihatsu Ayla X showcase."
+msgstr ""
+
+#: inc/admin-notice.php:76
+msgid "Open Studio Settings"
+msgstr ""
+
+#: inc/admin-notice.php:77
+msgid "Configure Menus"
+msgstr ""
+
+#: inc/admin-notice.php:78
+msgid "Dismiss"
+msgstr ""
+
+#: inc/block-styles-patterns.php:21
+msgid "Obsidian Studio Glass"
+msgstr ""
+
+#: inc/block-styles-patterns.php:29
+msgid "Forged Studio Callout"
+msgstr ""
+
+#: inc/block-styles-patterns.php:38
+msgid "Komara Forged Studio"
+msgstr ""
+
+#: inc/block-styles-patterns.php:44
+msgid "Daihatsu Ayla X — Ice Blue Metallic"
+msgstr ""
+
+#: inc/block-styles-patterns.php:45
+msgid "Crafted inside a dark architectural lighting loft highlighting the chrome-framed trapezoidal grille, crystal multi-reflector headlamps, and 14-inch 6-spoke silver alloys."
+msgstr ""
+
+#: inc/block-styles-patterns.php:46
+msgid "Explore Studio Specs"
+msgstr ""
+
+#: inc/block-styles-patterns.php:51
+msgid "Forged Studio Feature Banner"
+msgstr ""
+
+#: inc/block-styles-patterns.php:52
+msgid "Obsidian architectural glass hero callout designed for showcase features."
+msgstr ""
+
+#: inc/block-styles-patterns.php:63
+msgid "Chrome-Framed Fascia"
+msgstr ""
+
+#: inc/block-styles-patterns.php:64
+msgid "Trapezoidal multi-bar matte black grille framed by bright chrome surround and recessed round chrome fog lamps."
+msgstr ""
+
+#: inc/block-styles-patterns.php:65
+msgid "14-Inch 6-Spoke Alloys"
+msgstr ""
+
+#: inc/block-styles-patterns.php:66
+msgid "Precision silver star alloy wheels paired with horizontal chrome lower door molding and blacked-out B-pillars."
+msgstr ""
+
+#: inc/block-styles-patterns.php:71
+msgid "Vehicle Specification Columns"
+msgstr ""
+
+#: inc/block-styles-patterns.php:72
+msgid "Two-column frosted obsidian specification highlight grid."
+msgstr ""
+
+#: inc/breadcrumbs.php:22
+msgid "Studio"
+msgstr ""
+
+#: inc/breadcrumbs.php:30
+msgid "Journal"
+msgstr ""
+
+#. translators: %s: search query.
+#: inc/breadcrumbs.php:118
+msgid "Search: %s"
+msgstr ""
+
+#: inc/settings.php:18
+msgid "Forged Obsidian (Default)"
+msgstr ""
+
+#: inc/settings.php:19
+msgid "Dark architectural workshop canvas matching Forged Studio & Ice Blue Metallic Daihatsu Ayla X."
+msgstr ""
+
+#: inc/settings.php:35
+msgid "Ice Glass"
+msgstr ""
+
+#: inc/settings.php:36
+msgid "Translucent light showroom glass inspired by Ice Blue Metallic clearcoat."
+msgstr ""
+
+#: inc/settings.php:52
+msgid "Default White"
+msgstr ""
+
+#: inc/settings.php:53
+msgid "Crisp architectural gallery white with high-contrast slate typography."
+msgstr ""
+
+#: inc/settings.php:69
+msgid "Flat Box"
+msgstr ""
+
+#: inc/settings.php:70
+msgid "Sharp 0px geometric technical specification blueprint framing."
+msgstr ""
+
+#: inc/settings.php:112
+msgid "DAIHATSU AYLA X"
+msgstr ""
+
+#: inc/settings.php:113
+msgid "Ice Blue Metallic — Forged Architectural Studio Experience"
+msgstr ""
+
+#: inc/settings.php:245 inc/settings.php:246
+msgid "Komara Forged Settings"
+msgstr ""
+
+#: inc/settings.php:289
+msgid "Preset tokens loaded. Save Changes to publish."
+msgstr ""
+
+#: inc/settings.php:312
+msgid "Komara Forged Studio Settings"
+msgstr ""
+
+#: inc/settings.php:313
+msgid "Configure visual presets, surface geometry, WCAG AA color tokens, sidebar layout, and Daihatsu Ayla X workshop presentation."
+msgstr ""
+
+#: inc/settings.php:324
+msgid "1. One-Click Design Presets"
+msgstr ""
+
+#: inc/settings.php:325
+msgid "Choose a base studio visual style. All sliders and color pickers below synchronize automatically."
+msgstr ""
+
+#: inc/settings.php:326
+msgid "Design Presets"
+msgstr ""
+
+#: inc/settings.php:349
+msgid "2. Layout, Glass & Surface Controls"
+msgstr ""
+
+#: inc/settings.php:352
+msgid "Blog & Archive Sidebar"
+msgstr ""
+
+#: inc/settings.php:355
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/settings.php:356
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/settings.php:357
+msgid "No Sidebar (Single Column)"
+msgstr ""
+
+#: inc/settings.php:362
+msgid "Surface Framing"
+msgstr ""
+
+#: inc/settings.php:366
+msgid "Enable Non-Border surface mode (retains accessible input borders)"
+msgstr ""
+
+#: inc/settings.php:371
+msgid "Enable smooth radial ambient studio glow behind frosted glass"
+msgstr ""
+
+#: inc/settings.php:376
+msgid "Show Editorial Stories showcase band above footer"
+msgstr ""
+
+#: inc/settings.php:381
+msgid "Corner Radius"
+msgstr ""
+
+#: inc/settings.php:390
+msgid "Glass Surface Opacity"
+msgstr ""
+
+#: inc/settings.php:399
+msgid "Backdrop Blur Strength"
+msgstr ""
+
+#: inc/settings.php:411
+msgid "3. Color Tokens (WCAG AA Defaults)"
+msgstr ""
+
+#: inc/settings.php:415
+msgid "Canvas Background"
+msgstr ""
+
+#: inc/settings.php:416
+msgid "Surface / Glass Tint"
+msgstr ""
+
+#: inc/settings.php:417
+msgid "Primary Accent"
+msgstr ""
+
+#: inc/settings.php:418
+msgid "Hover / Metallic Accent"
+msgstr ""
+
+#: inc/settings.php:419
+msgid "Heading Text"
+msgstr ""
+
+#: inc/settings.php:420
+msgid "Body Text"
+msgstr ""
+
+#: inc/settings.php:421
+msgid "Muted Metadata Text"
+msgstr ""
+
+#: inc/settings.php:441
+msgid "4. Studio Front Page Copy"
+msgstr ""
+
+#: inc/settings.php:444
+msgid "Studio Hero Headline"
+msgstr ""
+
+#: inc/settings.php:448
+msgid "Studio Hero Subtitle"
+msgstr ""
+
+#: inc/settings.php:452
+msgid "Studio Contact Email"
+msgstr ""
+
+#: inc/settings.php:458
+msgid "Save Studio Settings"
+msgstr ""
+
+#: inc/setup.php:87
+msgid "Social Links Menu"
+msgstr ""
+
+#: inc/setup.php:104
+msgid "Widgets rendered on blog, archive, search, and single article views."
+msgstr ""
+
+#: inc/setup.php:184
+msgid "(Untitled)"
+msgstr ""
+
+#: inc/setup.php:316
+msgid "Social Links"
+msgstr ""
+
+#: inc/setup.php:337 inc/setup.php:347
+msgid "STUDIO"
+msgstr ""
+
+#: inc/setup.php:339
+msgid "EXTERIOR"
+msgstr ""
+
+#: inc/setup.php:341
+msgid "CRAFT"
+msgstr ""
+
+#: inc/setup.php:343
+msgid "SPECS"
+msgstr ""
+
+#: inc/setup.php:345
+msgid "CONTACT"
+msgstr ""
+
+#: template-parts/breadcrumbs.php:16
+msgid "Breadcrumb"
+msgstr ""
+
+#: template-parts/more-stories.php:34
+msgid "Latest Workshop Notes"
+msgstr ""
+
+#: template-parts/post-card.php:35
+msgid "Featured"
+msgstr ""
+
+#: template-parts/studio-showcase.php:22
+msgid "Architectural Loft Establishing Bay"
+msgstr ""
+
+#: template-parts/studio-showcase.php:23
+msgid "Ice Blue Metallic Daihatsu Ayla X centered on the illuminated ice-blue studio pad beneath overhead softboxes and hexagonal wall LEDs."
+msgstr ""
+
+#: template-parts/studio-showcase.php:31
+msgid "Chrome-Framed Trapezoidal Grille & Crystal Optics"
+msgstr ""
+
+#: template-parts/studio-showcase.php:32
+msgid "Low-angle macro inspection of the matte-black multi-bar grille, gleaming U-shaped chrome surround, oval Ayla badge, crystal halogen headlamps, and recessed chrome fog lamps."
+msgstr ""
+
+#: template-parts/studio-showcase.php:40
+msgid "Sculpted Front Three-Quarter Presence"
+msgstr ""
+
+#: template-parts/studio-showcase.php:41
+msgid "Twin hood character creases catching overhead linear studio illumination while hexagonal LED reflections glide across the Ice Blue Metallic doors."
+msgstr ""
+
+#: template-parts/studio-showcase.php:49
+msgid "14-Inch 6-Spoke Silver Star Alloy & Lower Molding"
+msgstr ""
+
+#: template-parts/studio-showcase.php:50
+msgid "Signature Type X 6-spoke silver alloy wheels aligned with the crisp horizontal chrome lower body-side molding strip and sculpted wheel arch."
+msgstr ""
+
+#: template-parts/studio-showcase.php:58
+msgid "Compact Five-Door Hatchback Silhouette"
+msgstr ""
+
+#: template-parts/studio-showcase.php:59
+msgid "Full side studio elevation highlighting the blacked-out B-pillars, body-colored wing mirrors, dark recessed lift-up door handles, and integrated rear roof spoiler."
+msgstr ""
+
+#: template-parts/studio-showcase.php:67
+msgid "Greenhouse Geometry & Rear Aero Spoiler"
+msgstr ""
+
+#: template-parts/studio-showcase.php:68
+msgid "Upward-tapering rear quarter glass, slim matte-black window surrounds, and body-colored upper tailgate spoiler framed by studio hex illumination."
+msgstr ""
+
+#: template-parts/studio-showcase.php:122
+msgid "01 / ARCHITECTURAL GARAGE WORKSHOP"
+msgstr ""
+
+#: template-parts/studio-showcase.php:128
+msgid "FINISH"
+msgstr ""
+
+#: template-parts/studio-showcase.php:129
+msgid "Ice Blue Metallic"
+msgstr ""
+
+#: template-parts/studio-showcase.php:132
+msgid "TRIM"
+msgstr ""
+
+#: template-parts/studio-showcase.php:133
+msgid "Type X 5-Door"
+msgstr ""
+
+#: template-parts/studio-showcase.php:136
+msgid "WHEELS"
+msgstr ""
+
+#: template-parts/studio-showcase.php:137
+msgid "14\" 6-Spoke Alloy"
+msgstr ""
+
+#: template-parts/studio-showcase.php:140
+msgid "ENGINE"
+msgstr ""
+
+#: template-parts/studio-showcase.php:141
+msgid "998cc 1KR-DE DOHC"
+msgstr ""
+
+#: template-parts/studio-showcase.php:147
+msgid "Workshop Camera and Lighting Controls"
+msgstr ""
+
+#: template-parts/studio-showcase.php:148
+msgid "Camera Angles"
+msgstr ""
+
+#: template-parts/studio-showcase.php:149
+msgid "01 LOFT"
+msgstr ""
+
+#: template-parts/studio-showcase.php:150
+msgid "02 FASCIA"
+msgstr ""
+
+#: template-parts/studio-showcase.php:151
+msgid "03 PROFILE"
+msgstr ""
+
+#: template-parts/studio-showcase.php:157
+msgid "LAMPS"
+msgstr ""
+
+#: template-parts/studio-showcase.php:161
+msgid "SHADER LAB"
+msgstr ""
+
+#: template-parts/studio-showcase.php:168
+msgid "Scroll to Exterior Inspection"
+msgstr ""
+
+#: template-parts/studio-showcase.php:172
+msgid "SCROLL"
+msgstr ""
+
+#: template-parts/studio-showcase.php:177
+msgid "Real-Time Studio Shader Controls"
+msgstr ""
+
+#: template-parts/studio-showcase.php:179
+msgid "STUDIO SHADER LAB"
+msgstr ""
+
+#: template-parts/studio-showcase.php:180
+msgid "Close Shader Lab"
+msgstr ""
+
+#: template-parts/studio-showcase.php:186
+msgid "LIGHTING ENVIRONMENT"
+msgstr ""
+
+#: template-parts/studio-showcase.php:188
+msgid "Forged Loft"
+msgstr ""
+
+#: template-parts/studio-showcase.php:189
+msgid "Ice Showroom"
+msgstr ""
+
+#: template-parts/studio-showcase.php:190
+msgid "Midnight Blue"
+msgstr ""
+
+#: template-parts/studio-showcase.php:191
+msgid "Amber Loft"
+msgstr ""
+
+#: template-parts/studio-showcase.php:197
+msgid "Studio Exposure"
+msgstr ""
+
+#: template-parts/studio-showcase.php:203
+msgid "Clearcoat Specular"
+msgstr ""
+
+#: template-parts/studio-showcase.php:209
+msgid "Metallic Depth"
+msgstr ""
+
+#: template-parts/studio-showcase.php:220
+msgid "02 / EXTERIOR ARCHITECTURE"
+msgstr ""
+
+#: template-parts/studio-showcase.php:221
+msgid "Every Line Preserved From The Original Ayla X"
+msgstr ""
+
+#: template-parts/studio-showcase.php:222
+msgid "Select any marker across the Ice Blue Metallic bodywork to inspect factory geometry, chrome detailing, lighting optics, and wheel stance."
+msgstr ""
+
+#: template-parts/studio-showcase.php:229
+msgid "Ice Blue Metallic Daihatsu Ayla X front three-quarter workshop view"
+msgstr ""
+
+#: template-parts/studio-showcase.php:236
+msgid "Inspect Ayla Oval Emblem"
+msgstr ""
+
+#: template-parts/studio-showcase.php:237
+msgid "Inspect Chrome-Framed Trapezoidal Grille"
+msgstr ""
+
+#: template-parts/studio-showcase.php:238
+msgid "Inspect Crystal Halogen Headlamps"
+msgstr ""
+
+#: template-parts/studio-showcase.php:239
+msgid "Inspect Chrome-Bezel Fog Lamps"
+msgstr ""
+
+#: template-parts/studio-showcase.php:240
+msgid "Inspect 14-Inch 6-Spoke Silver Alloys"
+msgstr ""
+
+#: template-parts/studio-showcase.php:241
+msgid "Inspect Horizontal Chrome Side Molding"
+msgstr ""
+
+#: template-parts/studio-showcase.php:246
+msgid "Signature Oval Ayla Emblem"
+msgstr ""
+
+#: template-parts/studio-showcase.php:247
+msgid "Centered cleanly on the steeply raked Ice Blue Metallic hood nose, the chrome-finished stylized A badge anchors the twin converging hood character lines."
+msgstr ""
+
+#: template-parts/studio-showcase.php:250
+msgid "SURFACE"
+msgstr ""
+
+#: template-parts/studio-showcase.php:251
+msgid "Mirror Chrome Over Sculpted Steel Hood"
+msgstr ""
+
+#: template-parts/studio-showcase.php:254
+msgid "SPEC CODE"
+msgstr ""
+
+#: template-parts/studio-showcase.php:255
+msgid "AYLA-X1 / FRONT-NOSE-01"
+msgstr ""
+
+#: template-parts/studio-showcase.php:261
+msgid "Next Detail"
+msgstr ""
+
+#: template-parts/studio-showcase.php:274
+msgid "03 / VISUAL FIDELITY VERIFICATION"
+msgstr ""
+
+#: template-parts/studio-showcase.php:275
+msgid "Studio Render vs. Reference Vehicle"
+msgstr ""
+
+#: template-parts/studio-showcase.php:276
+msgid "Drag the optical divider across the frame to verify exact paint hue, front grille proportion, chrome door molding, and 6-spoke wheel fidelity against the source Daihatsu Ayla X."
+msgstr ""
+
+#: template-parts/studio-showcase.php:283
+msgid "Original reference photo of Ice Blue Metallic Daihatsu Ayla X"
+msgstr ""
+
+#: template-parts/studio-showcase.php:293
+msgid "Forged architectural loft studio render of Ice Blue Metallic Daihatsu Ayla X"
+msgstr ""
+
+#: template-parts/studio-showcase.php:304
+msgid "FORGED LOFT STUDIO"
+msgstr ""
+
+#: template-parts/studio-showcase.php:305
+msgid "ORIGINAL AYLA X PHOTO"
+msgstr ""
+
+#: template-parts/studio-showcase.php:313
+msgid "Slide to compare Forged Studio render with Original Daihatsu Ayla X photo"
+msgstr ""
+
+#: template-parts/studio-showcase.php:325
+msgid "04 / WORK DETAIL & MACRO CRAFT"
+msgstr ""
+
+#: template-parts/studio-showcase.php:326
+msgid "Precision Lighting Meets Everyday Iconography"
+msgstr ""
+
+#: template-parts/studio-showcase.php:328
+msgid "Translated into an obsidian architectural workshop, the Ice Blue Metallic Daihatsu Ayla Type X transforms under baked warm loft indirect light and razor-clean specular softbox ribbons. Every panel gap, chrome strip, and alloy spoke is documented in full studio resolution."
+msgstr ""
+
+#: template-parts/studio-showcase.php:333
+msgid "VEHICLE"
+msgstr ""
+
+#: template-parts/studio-showcase.php:334
+msgid "Daihatsu Ayla Type X (Gen-1)"
+msgstr ""
+
+#: template-parts/studio-showcase.php:337
+msgid "EXTERIOR PAINT"
+msgstr ""
+
+#: template-parts/studio-showcase.php:338
+msgid "Light Ice Blue Metallic"
+msgstr ""
+
+#: template-parts/studio-showcase.php:341
+msgid "ENVIRONMENT"
+msgstr ""
+
+#: template-parts/studio-showcase.php:342
+msgid "Obsidian Concrete Loft + Hex LED Array"
+msgstr ""
+
+#: template-parts/studio-showcase.php:345
+msgid "DIRECTION"
+msgstr ""
+
+#: template-parts/studio-showcase.php:346
+msgid "Komara Creative Studio"
+msgstr ""
+
+#: template-parts/studio-showcase.php:361
+msgid "Inspect %s fullscreen"
+msgstr ""
+
+#: template-parts/studio-showcase.php:393
+msgid "05 / TECHNICAL SPECIFICATION LEDGER"
+msgstr ""
+
+#: template-parts/studio-showcase.php:394
+msgid "Daihatsu Ayla Type X — Engineering Sheet"
+msgstr ""
+
+#: template-parts/studio-showcase.php:399
+msgid "Powertrain & Efficiency"
+msgstr ""
+
+#: template-parts/studio-showcase.php:401
+msgid "Engine Code"
+msgstr ""
+
+#: template-parts/studio-showcase.php:402
+msgid "Displacement"
+msgstr ""
+
+#: template-parts/studio-showcase.php:403
+msgid "Max Output"
+msgstr ""
+
+#: template-parts/studio-showcase.php:404
+msgid "Max Torque"
+msgstr ""
+
+#: template-parts/studio-showcase.php:405
+msgid "Fuel System"
+msgstr ""
+
+#: template-parts/studio-showcase.php:406
+msgid "Transmission"
+msgstr ""
+
+#: template-parts/studio-showcase.php:411
+msgid "Exterior & Dimensions"
+msgstr ""
+
+#: template-parts/studio-showcase.php:413
+msgid "L × W × H"
+msgstr ""
+
+#: template-parts/studio-showcase.php:414
+msgid "Wheelbase"
+msgstr ""
+
+#: template-parts/studio-showcase.php:415
+msgid "Ground Clearance"
+msgstr ""
+
+#: template-parts/studio-showcase.php:416
+msgid "Front Grille"
+msgstr ""
+
+#: template-parts/studio-showcase.php:416
+msgid "Black Multi-Bar with Chrome U-Frame"
+msgstr ""
+
+#: template-parts/studio-showcase.php:417
+msgid "Wheels & Tires"
+msgstr ""
+
+#: template-parts/studio-showcase.php:418
+msgid "Signature Trim"
+msgstr ""
+
+#: template-parts/studio-showcase.php:418
+msgid "Chrome Side Molding, Fog Lamps, Roof Spoiler"
+msgstr ""
+
+#: template-parts/studio-showcase.php:430
+msgid "06 / STUDIO ACCESS"
+msgstr ""
+
+#: template-parts/studio-showcase.php:431
+msgid "Commission a Custom Digital Showroom"
+msgstr ""
+
+#: template-parts/studio-showcase.php:433
+msgid "Bring cinematic automotive lighting, bespoke vehicle fidelity, and tactile real-time web presentation to your brand or dealership."
+msgstr ""
+
+#: template-parts/studio-showcase.php:444
+msgid "Your Name"
+msgstr ""
+
+#: template-parts/studio-showcase.php:445
+msgid "Komara Client"
+msgstr ""
+
+#: template-parts/studio-showcase.php:448
+msgid "Email Address"
+msgstr ""
+
+#: template-parts/studio-showcase.php:452
+msgid "Vehicle / Project Brief"
+msgstr ""
+
+#: template-parts/studio-showcase.php:453
+msgid "Tell us about your vehicle showcase or studio build…"
+msgstr ""
+
+#: template-parts/studio-showcase.php:456
+msgid "Request Studio Access"
+msgstr ""
+
+#: template-parts/studio-showcase.php:469
+msgid "Close lightbox"
+msgstr ""
+
+#: template-parts/studio-showcase.php:471
+msgid "CLOSE"
+msgstr ""

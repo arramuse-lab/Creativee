@@ -1,0 +1,153 @@
+/**
+ * Komara Forged — Scoped WordPress Dashboard Settings Styles
+ */
+
+.kf-admin-wrap {
+	max-width: 1020px;
+}
+
+.kf-admin-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 22px 26px;
+	margin: 16px 0 20px;
+	background: #060e14;
+	color: #f8fafc;
+	border-radius: 10px;
+	border: 1px solid rgba(187, 246, 226, 0.22);
+}
+
+.kf-admin-header h1 {
+	margin: 0 0 6px;
+	color: #f8fafc;
+	font-size: 22px;
+	font-weight: 700;
+}
+
+.kf-admin-subtitle {
+	margin: 0;
+	color: #cbd5e1;
+	font-size: 13px;
+}
+
+.kf-admin-badge {
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: #bbf6e2;
+	color: #010508;
+	font-weight: 700;
+	font-size: 12px;
+	flex-shrink: 0;
+}
+
+.kf-admin-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 22px 26px;
+	margin-bottom: 20px;
+}
+
+.kf-admin-card h2 {
+	margin: 0 0 10px;
+	font-size: 16px;
+}
+
+.kf-preset-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 14px;
+	margin-top: 14px;
+}
+
+.kf-preset-tile {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 16px;
+	border: 2px solid #dcdcde;
+	border-radius: 10px;
+	background: #f8fafc;
+	cursor: pointer;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kf-preset-tile:hover,
+.kf-preset-tile.is-selected {
+	border-color: #2271b1;
+	background: #ffffff;
+	box-shadow: 0 6px 18px rgba(34, 113, 177, 0.14);
+}
+
+/* Keyboard focus indicator for visually hidden radio inside preset tile */
+.kf-preset-tile:focus-within {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.kf-preset-radio {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+}
+
+.kf-preset-swatches {
+	display: flex;
+	gap: 6px;
+}
+
+.kf-preset-swatches span {
+	width: 24px;
+	height: 24px;
+	border-radius: 999px;
+	border: 1px solid rgba(15, 23, 42, 0.18);
+}
+
+.kf-preset-name {
+	font-size: 14px;
+	color: #0f172a;
+}
+
+.kf-preset-desc {
+	font-size: 12px;
+	color: #475569;
+	line-height: 1.45;
+}
+
+.kf-range-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.kf-range-row input[type="range"] {
+	width: 240px;
+}
+
+.kf-range-row output {
+	font-weight: 700;
+	min-width: 48px;
+}
+
+.kf-check-row {
+	display: inline-block;
+	margin-bottom: 8px;
+}
+
+.kf-color-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 16px;
+	margin-top: 14px;
+}
+
+.kf-color-item label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 6px;
+	font-size: 13px;
+}
