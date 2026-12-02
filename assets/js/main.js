@@ -1,5 +1,5 @@
 /**
- * Komara Forged — Deferred Zero-jQuery Front-End Interaction & Studio FX Engine
+ * Creativee — Deferred Zero-jQuery Front-End Interaction & Studio FX Engine
  *
  * Handles:
  * 1. Accessible header search popover + mobile nav drawer with full Tab/Shift+Tab focus trap & Escape restore.
@@ -16,11 +16,11 @@
 	/* ----------------------------------------------------------------------
 	   1. Accessible Header Navigation, Focus Trap & Search Popover
 	   ---------------------------------------------------------------------- */
-	var header = document.getElementById('kf-header');
-	var searchToggle = document.getElementById('kf-search-toggle');
-	var searchPopover = document.getElementById('kf-search-popover');
-	var menuToggle = document.getElementById('kf-menu-toggle');
-	var primaryNav = document.getElementById('kf-primary-nav');
+	var header = document.getElementById('creativee-header');
+	var searchToggle = document.getElementById('creativee-search-toggle');
+	var searchPopover = document.getElementById('creativee-search-popover');
+	var menuToggle = document.getElementById('creativee-menu-toggle');
+	var primaryNav = document.getElementById('creativee-primary-nav');
 
 	function getFocusable(root) {
 		if (!root) {
@@ -153,21 +153,21 @@
 	updateHeaderScroll();
 
 	/* ----------------------------------------------------------------------
-	   2. Forged × Daihatsu Ayla X Interactive Studio Stage
+	   2. Creativee × Daihatsu Ayla X Interactive Studio Stage
 	   ---------------------------------------------------------------------- */
-	var experience = document.getElementById('kf-studio-experience');
+	var experience = document.getElementById('creativee-studio-experience');
 	if (!experience) {
 		return;
 	}
 
-	var cameraEl = document.getElementById('kf-stage-camera');
-	var layers = Array.prototype.slice.call(experience.querySelectorAll('.kf-stage-layer'));
+	var cameraEl = document.getElementById('creativee-stage-camera');
+	var layers = Array.prototype.slice.call(experience.querySelectorAll('.creativee-stage-layer'));
 	var angleBtns = Array.prototype.slice.call(experience.querySelectorAll('[data-set-angle]'));
-	var lampsBtn = document.getElementById('kf-toggle-lamps');
-	var shaderToggle = document.getElementById('kf-toggle-shader');
-	var shaderDrawer = document.getElementById('kf-shader-drawer');
-	var shaderClose = document.getElementById('kf-close-shader');
-	var scrollIndicator = document.getElementById('kf-scroll-indicator');
+	var lampsBtn = document.getElementById('creativee-toggle-lamps');
+	var shaderToggle = document.getElementById('creativee-toggle-shader');
+	var shaderDrawer = document.getElementById('creativee-shader-drawer');
+	var shaderClose = document.getElementById('creativee-close-shader');
+	var scrollIndicator = document.getElementById('creativee-scroll-indicator');
 	var userLockedAngle = false;
 	var currentAngle = 0;
 
@@ -193,7 +193,7 @@
 	});
 
 	// Scroll-driven studio camera transitions & nav active highlighting
-	var navLinks = Array.prototype.slice.call(document.querySelectorAll('.kf-nav-link[href^="#"]'));
+	var navLinks = Array.prototype.slice.call(document.querySelectorAll('.creativee-nav-link[href^="#"]'));
 	var sections = Array.prototype.slice.call(experience.querySelectorAll('[data-camera-section]'));
 
 	function onStudioScroll() {
@@ -206,7 +206,7 @@
 		}
 		if (cameraEl) {
 			var progress = Math.min(1, y / Math.max(1, window.innerHeight * 2.5));
-			cameraEl.style.setProperty('--kf-zoom', (1.03 + progress * 0.055).toFixed(4));
+			cameraEl.style.setProperty('--creativee-zoom', (1.03 + progress * 0.055).toFixed(4));
 		}
 
 		var mid = window.innerHeight * 0.42;
@@ -275,17 +275,17 @@
 		});
 	});
 
-	var ctrlExposure = document.getElementById('kf-ctrl-exposure');
-	var ctrlGloss = document.getElementById('kf-ctrl-gloss');
-	var ctrlContrast = document.getElementById('kf-ctrl-contrast');
-	var outExposure = document.getElementById('kf-out-exposure');
-	var outGloss = document.getElementById('kf-out-gloss');
-	var outContrast = document.getElementById('kf-out-contrast');
+	var ctrlExposure = document.getElementById('creativee-ctrl-exposure');
+	var ctrlGloss = document.getElementById('creativee-ctrl-gloss');
+	var ctrlContrast = document.getElementById('creativee-ctrl-contrast');
+	var outExposure = document.getElementById('creativee-out-exposure');
+	var outGloss = document.getElementById('creativee-out-gloss');
+	var outContrast = document.getElementById('creativee-out-contrast');
 
 	if (ctrlExposure && cameraEl) {
 		ctrlExposure.addEventListener('input', function () {
 			var v = Number(ctrlExposure.value);
-			cameraEl.style.setProperty('--kf-exposure', (v / 100).toFixed(2));
+			cameraEl.style.setProperty('--creativee-exposure', (v / 100).toFixed(2));
 			if (outExposure) {
 				outExposure.textContent = v + '%';
 			}
@@ -294,7 +294,7 @@
 	if (ctrlGloss && cameraEl) {
 		ctrlGloss.addEventListener('input', function () {
 			var v = Number(ctrlGloss.value);
-			cameraEl.style.setProperty('--kf-gloss-alpha', (v / 100).toFixed(2));
+			cameraEl.style.setProperty('--creativee-gloss-alpha', (v / 100).toFixed(2));
 			if (outGloss) {
 				outGloss.textContent = v + '%';
 			}
@@ -303,7 +303,7 @@
 	if (ctrlContrast && cameraEl) {
 		ctrlContrast.addEventListener('input', function () {
 			var v = Number(ctrlContrast.value);
-			cameraEl.style.setProperty('--kf-contrast', (v / 100).toFixed(2));
+			cameraEl.style.setProperty('--creativee-contrast', (v / 100).toFixed(2));
 			if (outContrast) {
 				outContrast.textContent = v + '%';
 			}
@@ -313,7 +313,7 @@
 	/* ----------------------------------------------------------------------
 	   3. Real-Time 3D Pointer Parallax & Specular Clearcoat Canvas FX
 	   ---------------------------------------------------------------------- */
-	var fxCanvas = document.getElementById('kf-fx-canvas');
+	var fxCanvas = document.getElementById('creativee-fx-canvas');
 	var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 	var pointerTarget = { x: 0.5, y: 0.5 };
 	var pointerSmooth = { x: 0.5, y: 0.5 };
@@ -363,8 +363,8 @@
 			if (cameraEl) {
 				var dx = (pointerSmooth.x - 0.5) * -22;
 				var dy = (pointerSmooth.y - 0.5) * -14;
-				cameraEl.style.setProperty('--kf-px', dx.toFixed(2) + 'px');
-				cameraEl.style.setProperty('--kf-py', dy.toFixed(2) + 'px');
+				cameraEl.style.setProperty('--creativee-px', dx.toFixed(2) + 'px');
+				cameraEl.style.setProperty('--creativee-py', dy.toFixed(2) + 'px');
 			}
 
 			var w = fxCanvas.width;
@@ -416,7 +416,7 @@
 			title: 'Signature Oval Ayla Emblem',
 			desc: 'Centered cleanly on the steeply raked Ice Blue Metallic hood nose, the chrome-finished stylized A badge anchors the twin converging hood character lines.',
 			surface: 'Mirror Chrome Over Sculpted Steel Hood',
-			code: 'AYLA-X1 / FRONT-NOSE-01'
+			code: 'CREATIVEE-X1 / FRONT-NOSE-01'
 		},
 		{
 			key: 'grille',
@@ -424,7 +424,7 @@
 			title: 'Chrome-Framed Trapezoidal Multi-Bar Grille',
 			desc: 'Wide matte-black horizontal intake slats bordered along both flanks and lower chin by a continuous gleaming U-shaped chrome surround.',
 			surface: 'Matte Black ABS Slats + U-Shaped Bright Chrome',
-			code: 'AYLA-X1 / INTAKE-GRILLE-02'
+			code: 'CREATIVEE-X1 / INTAKE-GRILLE-02'
 		},
 		{
 			key: 'headlamp',
@@ -432,7 +432,7 @@
 			title: 'Swept Crystal Multi-Reflector Headlamps',
 			desc: 'Angular teardrop crystal polycarbonate lenses housing high-clarity multi-reflector halogen beams, dark inner accent trim, and amber outer turn signals.',
 			surface: 'Crystal Clear Polycarbonate + Smoked Inner Trim',
-			code: 'AYLA-X1 / OPTIC-HL-03'
+			code: 'CREATIVEE-X1 / OPTIC-HL-03'
 		},
 		{
 			key: 'foglamp',
@@ -440,7 +440,7 @@
 			title: 'Chrome-Bezel Recessed Front Fog Lamps',
 			desc: 'Circular halogen fog lamps set into deeply sculpted black bumper pockets and ringed by precision mirror-chrome bezels.',
 			surface: 'Recessed Matte Housing + Chrome Ring Bezel',
-			code: 'AYLA-X1 / OPTIC-FOG-04'
+			code: 'CREATIVEE-X1 / OPTIC-FOG-04'
 		},
 		{
 			key: 'alloy',
@@ -448,7 +448,7 @@
 			title: '14-Inch 6-Spoke Silver Star Alloy Wheels',
 			desc: 'Factory Type X cast silver 6-spoke star alloy rims with four-lug center hubs wrapped in 175/65 R14 low-rolling-resistance eco tires.',
 			surface: 'Painted Silver Metallic Cast Alloy · 14×5J',
-			code: 'AYLA-X1 / WHEEL-6SPK-05'
+			code: 'CREATIVEE-X1 / WHEEL-6SPK-05'
 		},
 		{
 			key: 'molding',
@@ -456,16 +456,16 @@
 			title: 'Horizontal Chrome Side Molding & Flap Handles',
 			desc: 'Straight horizontal chrome lower body-side molding accenting both front and rear doors beneath recessed dark lift-up flap handles and blacked-out B-pillars.',
 			surface: 'Chrome Accent Strip Over Ice Blue Metallic',
-			code: 'AYLA-X1 / SIDE-TRIM-06'
+			code: 'CREATIVEE-X1 / SIDE-TRIM-06'
 		}
 	];
 
-	var pins = Array.prototype.slice.call(experience.querySelectorAll('.kf-pin'));
-	var hsIndex = document.getElementById('kf-hs-index');
-	var hsTitle = document.getElementById('kf-hs-title');
-	var hsDesc = document.getElementById('kf-hs-desc');
-	var hsSurface = document.getElementById('kf-hs-surface');
-	var hsCode = document.getElementById('kf-hs-code');
+	var pins = Array.prototype.slice.call(experience.querySelectorAll('.creativee-pin'));
+	var hsIndex = document.getElementById('creativee-hs-index');
+	var hsTitle = document.getElementById('creativee-hs-title');
+	var hsDesc = document.getElementById('creativee-hs-desc');
+	var hsSurface = document.getElementById('creativee-hs-surface');
+	var hsCode = document.getElementById('creativee-hs-code');
 	var activeHsIdx = 0;
 
 	function renderHotspot(index) {
@@ -505,9 +505,9 @@
 	/* ----------------------------------------------------------------------
 	   5. Exact Photo Match Optical Comparison Slider
 	   ---------------------------------------------------------------------- */
-	var compareRange = document.getElementById('kf-compare-range');
-	var compareReveal = document.getElementById('kf-compare-reveal');
-	var compareLine = document.getElementById('kf-compare-line');
+	var compareRange = document.getElementById('creativee-compare-range');
+	var compareReveal = document.getElementById('creativee-compare-reveal');
+	var compareLine = document.getElementById('creativee-compare-line');
 
 	function updateCompare() {
 		if (!compareRange || !compareReveal || !compareLine) {
@@ -526,11 +526,11 @@
 	/* ----------------------------------------------------------------------
 	   6. Fullscreen WorkLightbox Modal
 	   ---------------------------------------------------------------------- */
-	var lightbox = document.getElementById('kf-lightbox');
-	var lbImg = document.getElementById('kf-lb-img');
-	var lbTitle = document.getElementById('kf-lb-title');
-	var lbCaption = document.getElementById('kf-lb-caption');
-	var lbClose = document.getElementById('kf-lb-close');
+	var lightbox = document.getElementById('creativee-lightbox');
+	var lbImg = document.getElementById('creativee-lb-img');
+	var lbTitle = document.getElementById('creativee-lb-title');
+	var lbCaption = document.getElementById('creativee-lb-caption');
+	var lbClose = document.getElementById('creativee-lb-close');
 	var lastTrigger = null;
 
 	function closeLightbox() {
@@ -544,7 +544,7 @@
 		}
 	}
 
-	Array.prototype.slice.call(experience.querySelectorAll('.kf-media-trigger')).forEach(function (btn) {
+	Array.prototype.slice.call(experience.querySelectorAll('.creativee-media-trigger')).forEach(function (btn) {
 		btn.addEventListener('click', function () {
 			if (!lightbox || !lbImg) {
 				return;
@@ -581,15 +581,15 @@
 	/* ----------------------------------------------------------------------
 	   7. ContactUI Interactive Studio Access Form
 	   ---------------------------------------------------------------------- */
-	var contactForm = document.getElementById('kf-studio-contact-form');
-	var contactFeedback = document.getElementById('kf-form-feedback');
+	var contactForm = document.getElementById('creativee-studio-contact-form');
+	var contactFeedback = document.getElementById('creativee-form-feedback');
 
 	if (contactForm && contactFeedback) {
 		contactForm.addEventListener('submit', function (ev) {
 			ev.preventDefault();
-			var nameEl = document.getElementById('kf-inquiry-name');
-			var emailEl = document.getElementById('kf-inquiry-email');
-			var noteEl = document.getElementById('kf-inquiry-note');
+			var nameEl = document.getElementById('creativee-inquiry-name');
+			var emailEl = document.getElementById('creativee-inquiry-email');
+			var noteEl = document.getElementById('creativee-inquiry-note');
 			var nameVal = nameEl ? nameEl.value.trim() : '';
 			var emailVal = emailEl ? emailEl.value.trim() : '';
 			var noteVal = noteEl ? noteEl.value.trim() : '';
@@ -598,7 +598,7 @@
 				contactFeedback.textContent = 'Please complete your name, valid email address, and vehicle brief.';
 				return;
 			}
-			contactFeedback.textContent = 'Thank you, ' + nameVal + '. Your Daihatsu Ayla X studio inquiry has been queued by Komara.';
+			contactFeedback.textContent = 'Thank you, ' + nameVal + '. Your Daihatsu Ayla X studio inquiry has been queued by Creativee.';
 			contactForm.reset();
 		});
 	}

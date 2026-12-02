@@ -1,6 +1,6 @@
-# Komara Forged — Daihatsu Ayla X Studio
+# Creativee — Daihatsu Ayla X Studio
 
-> Architectural 3D automotive workshop showcase redesigned around the Ice Blue Metallic first-generation Daihatsu Ayla Type X. Developed by Komara.
+> Architectural 3D automotive workshop showcase built by Creativee around the Ice Blue Metallic first-generation Daihatsu Ayla Type X. Developed by Komara.
 
 ## Live Experience
 - Website: https://arramuse-lab.github.io/Creativee/
